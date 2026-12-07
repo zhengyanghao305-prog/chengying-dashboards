@@ -1,12 +1,12 @@
 {
-  "running": false,
-  "startedAt": "2026-12-06 09:30:02",
+  "running": true,
+  "startedAt": "2026-12-07 09:30:02",
   "force": false,
   "total": 7,
-  "done": 7,
+  "done": 5,
   "skipped": 2,
-  "current": "",
-  "heartbeat": 1796520849,
+  "current": "核心板块全量同步",
+  "heartbeat": 1796607189,
   "steps": [
     {
       "label": "产品索引 product-index",
@@ -19,51 +19,42 @@
     {
       "label": "商品链接 product-links",
       "status": "ok",
-      "msg": "源数据 6452 条\n✅ 输出 F:\\workbuddy\\工作台\\data\\product-links.json\n   产品 12 · 链接 98 · 推广计划 98 · 更新至 2026-12-04 · 0.55 MB",
+      "msg": "源数据 6471 条\n✅ 输出 F:\\workbuddy\\工作台\\data\\product-links.json\n   产品 12 · 链接 97 · 推广计划 97 · 更新至 2026-12-05 · 0.54 MB",
       "ts": "09:30:02",
       "elapsed_sec": 0,
-      "log_tail": "源数据 6452 条\n✅ 输出 F:\\workbuddy\\工作台\\data\\product-links.json\n   产品 12 · 链接 98 · 推广计划 98 · 更新至 2026-12-04 · 0.55 MB"
+      "log_tail": "源数据 6471 条\n✅ 输出 F:\\workbuddy\\工作台\\data\\product-links.json\n   产品 12 · 链接 97 · 推广计划 97 · 更新至 2026-12-05 · 0.54 MB"
     },
     {
       "label": "飞书BI归档 feishu_bi",
       "status": "skip",
       "msg": "已是最新（源与本地均至 2026-09-22）",
       "ts": "09:30:02",
-      "elapsed_sec": 2,
+      "elapsed_sec": 1,
       "log_tail": ""
     },
     {
       "label": "公盘BI兜底 sync_bi_share",
       "status": "ok",
       "msg": "· 零售销售报表_链接商品数据表.xlsx → 45062 行\n  · 零售销售报表_链接商品数据表.xlsx → 31808 行\n  → 公盘窗口与本地一致，无需补齐",
-      "ts": "09:30:19",
-      "elapsed_sec": 14,
+      "ts": "09:30:20",
+      "elapsed_sec": 15,
       "log_tail": "  · 零售销售报表_链接商品数据表.xlsx → 45062 行"
     },
     {
       "label": "飞书运营日报 feishu_daily",
       "status": "skip",
       "msg": "已是最新（源与本地均至 2026-09-22）",
-      "ts": "09:30:19",
+      "ts": "09:30:20",
       "elapsed_sec": 1,
       "log_tail": ""
     },
     {
       "label": "核心板块全量同步",
-      "status": "ok",
-      "msg": "推送 platform-trend 失败: HTTP Error 404: Not Found\n  [WARN] 推送 product-index 失败: HTTP Error 404: Not Found\n  [WARN] 推送 product-links 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-details 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-profit-history 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-ship-detail 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sync 失败: HTTP Error 404: Not Found\n  [WARN] 推送 trend-analysis 失败: HTTP Error 404: Not Found\n☁️ 已推送 0/47 个板块到云端(Railway)，所有网页版已同步\n→ 部署到 GitHub Pages（新工作台）...\n✅ GitHub Pages 部署完成",
-      "ts": "09:34:07",
-      "elapsed_sec": 226,
-      "log_tail": "  [WARN] 推送 owner_notify_state 失败: HTTP Error 404: Not Found\n  [WARN] 推送 platform-trend 失败: HTTP Error 404: Not Found\n  [WARN] 推送 product-index 失败: HTTP Error 404: Not Found\n  [WARN] 推送 product-links 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-details 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-profit-history 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-ship-detail 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sync 失败: HTTP Error 404: Not Found\n  [WARN] 推送 trend-analysis 失败: HTTP Error 404: Not Found\n☁️ 已推送 0/47 个板块到云端(Railway)，所有网页版已同步\n→ 部署到 GitHub Pages（新工作台）..."
-    },
-    {
-      "label": "数据健康自检 _health",
-      "status": "fail",
-      "msg": "rc=1 ==============================================================\n工作台数据体检  2026-12-06 09:34:08\n==============================================================\n✅ 店铺日报         最新 2026-12-05（滞后 1 天）\n✅ 销售预警         最新 2026-12-05（滞后 1 天）\n✅ 广告ROI        最新 2026-12-05（滞后 1 天）\n✅ 拼多多推广计划      最新 2026-12-05（滞后 1 天）\n❌ 发货明细         发货明细为空，但原件打印地毯第4行（天猫）发货额878元、发货单数9\n⚠️  备货预警         数据停在 2026-12-02，已滞后 4 天（上限 3 天）\n✅ 平台趋势         最新 2026-12-06（滞后 0 天）\n✅ 品类趋势         最新 2026-12-06（滞后 0 天）\n✅ 商品索引         最新 2026-12-06（滞后 0 天）\n✅ 商品链接         最新 2026-12-05（滞后 1 天）\n⚠️  飞书销售数据       数据停在 2026-12-01，已滞后 5 天（上限 3 天）\n⚠️  飞书零售数据       数据停在 2026-12-01，已滞后 5 天（上限 3 天）\n--------------------------------------------------------------\n正常 8 / 滞后 3 / 异常 1\n已推送告警给 Sunny",
-      "ts": "09:34:09",
-      "elapsed_sec": 2,
-      "log_tail": "✅ 广告ROI        最新 2026-12-05（滞后 1 天）\n✅ 拼多多推广计划      最新 2026-12-05（滞后 1 天）\n❌ 发货明细         发货明细为空，但原件打印地毯第4行（天猫）发货额878元、发货单数9\n⚠️  备货预警         数据停在 2026-12-02，已滞后 4 天（上限 3 天）\n✅ 平台趋势         最新 2026-12-06（滞后 0 天）\n✅ 品类趋势         最新 2026-12-06（滞后 0 天）\n✅ 商品索引         最新 2026-12-06（滞后 0 天）\n✅ 商品链接         最新 2026-12-05（滞后 1 天）\n⚠️  飞书销售数据       数据停在 2026-12-01，已滞后 5 天（上限 3 天）\n⚠️  飞书零售数据       数据停在 2026-12-01，已滞后 5 天（上限 3 天）\n--------------------------------------------------------------\n正常 8 / 滞后 3 / 异常 1"
+      "status": "running",
+      "msg": "运行中（167s）…",
+      "ts": "09:30:21",
+      "elapsed_sec": 167,
+      "log_tail": "  [WARN] 推送 owner_notify_state 失败: HTTP Error 404: Not Found\n  [WARN] 推送 platform-trend 失败: HTTP Error 404: Not Found\n  [WARN] 推送 product-index 失败: HTTP Error 404: Not Found\n  [WARN] 推送 product-links 失败: [WinError 10054] 远程主机强迫关闭了一个现有的连接。\n  [WARN] 推送 sales-alert 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-details 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-profit-history 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-ship-detail 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sync 失败: HTTP Error 404: Not Found\n  [WARN] 推送 trend-analysis 失败: HTTP Error 404: Not Found\n☁️ 已推送 0/47 个板块到云端(Railway)，所有网页版已同步\n→ 部署到 GitHub Pages（新工作台）..."
     }
-  ],
-  "finishedAt": "2026-12-06 09:34:09"
+  ]
 }

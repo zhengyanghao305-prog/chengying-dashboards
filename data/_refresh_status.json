@@ -1,12 +1,12 @@
 {
-  "running": true,
+  "running": false,
   "startedAt": "2026-12-08 09:30:02",
   "force": false,
   "total": 7,
-  "done": 5,
+  "done": 7,
   "skipped": 2,
-  "current": "核心板块全量同步",
-  "heartbeat": 1796693596,
+  "current": "",
+  "heartbeat": 1796693651,
   "steps": [
     {
       "label": "产品索引 product-index",
@@ -50,11 +50,20 @@
     },
     {
       "label": "核心板块全量同步",
-      "status": "running",
-      "msg": "运行中（178s）…",
-      "ts": "09:30:17",
-      "elapsed_sec": 178,
+      "status": "ok",
+      "msg": "推送 platform-trend 失败: HTTP Error 404: Not Found\n  [WARN] 推送 product-index 失败: HTTP Error 404: Not Found\n  [WARN] 推送 product-links 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-details 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-profit-history 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-ship-detail 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sync 失败: HTTP Error 404: Not Found\n  [WARN] 推送 trend-analysis 失败: HTTP Error 404: Not Found\n☁️ 已推送 0/47 个板块到云端(Railway)，所有网页版已同步\n→ 部署到 GitHub Pages（新工作台）...\n✅ GitHub Pages 部署完成",
+      "ts": "09:34:09",
+      "elapsed_sec": 231,
       "log_tail": "  [WARN] 推送 owner_notify_state 失败: HTTP Error 404: Not Found\n  [WARN] 推送 platform-trend 失败: HTTP Error 404: Not Found\n  [WARN] 推送 product-index 失败: HTTP Error 404: Not Found\n  [WARN] 推送 product-links 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-details 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-profit-history 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-ship-detail 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sync 失败: HTTP Error 404: Not Found\n  [WARN] 推送 trend-analysis 失败: HTTP Error 404: Not Found\n☁️ 已推送 0/47 个板块到云端(Railway)，所有网页版已同步\n→ 部署到 GitHub Pages（新工作台）..."
+    },
+    {
+      "label": "数据健康自检 _health",
+      "status": "fail",
+      "msg": "rc=1 ==============================================================\n工作台数据体检  2026-12-08 09:34:10\n==============================================================\n✅ 店铺日报         最新 2026-12-07（滞后 1 天）\n✅ 销售预警         最新 2026-12-07（滞后 1 天）\n✅ 广告ROI        最新 2026-12-07（滞后 1 天）\n✅ 拼多多推广计划      最新 2026-12-07（滞后 1 天）\n⚠️  发货明细         数据停在 2026-12-04，已滞后 4 天（上限 2 天）\n⚠️  备货预警         数据停在 2026-12-02，已滞后 6 天（上限 3 天）\n✅ 平台趋势         最新 2026-12-08（滞后 0 天）\n✅ 品类趋势         最新 2026-12-08（滞后 0 天）\n✅ 商品索引         最新 2026-12-08（滞后 0 天）\n✅ 商品链接         最新 2026-12-07（滞后 1 天）\n⚠️  飞书销售数据       数据停在 2026-12-01，已滞后 7 天（上限 3 天）\n⚠️  飞书零售数据       数据停在 2026-12-01，已滞后 7 天（上限 3 天）\n--------------------------------------------------------------\n正常 8 / 滞后 4 / 异常 0\n已推送告警给 Sunny",
+      "ts": "09:34:11",
+      "elapsed_sec": 1,
+      "log_tail": "✅ 广告ROI        最新 2026-12-07（滞后 1 天）\n✅ 拼多多推广计划      最新 2026-12-07（滞后 1 天）\n⚠️  发货明细         数据停在 2026-12-04，已滞后 4 天（上限 2 天）\n⚠️  备货预警         数据停在 2026-12-02，已滞后 6 天（上限 3 天）\n✅ 平台趋势         最新 2026-12-08（滞后 0 天）\n✅ 品类趋势         最新 2026-12-08（滞后 0 天）\n✅ 商品索引         最新 2026-12-08（滞后 0 天）\n✅ 商品链接         最新 2026-12-07（滞后 1 天）\n⚠️  飞书销售数据       数据停在 2026-12-01，已滞后 7 天（上限 3 天）\n⚠️  飞书零售数据       数据停在 2026-12-01，已滞后 7 天（上限 3 天）\n--------------------------------------------------------------\n正常 8 / 滞后 4 / 异常 0"
     }
-  ]
+  ],
+  "finishedAt": "2026-12-08 09:34:11"
 }

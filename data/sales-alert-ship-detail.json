@@ -1,388 +1,375 @@
 {
-  "date": "2026-12-11",
-  "total_pay": 62787.35,
-  "total_ship": 70722.33,
-  "pay_ship_ratio": 112.6,
-  "judgment": "发货超前（增长）",
-  "total_profit": 7161.47,
-  "profit_rate": 10.13,
-  "abnormal_count": 11,
+  "date": "2026-12-12",
+  "total_pay": 89045.6,
+  "total_ship": 73075.09,
+  "pay_ship_ratio": 82.1,
+  "judgment": "发货滞后（预警）",
+  "total_profit": 2191.45,
+  "profit_rate": 3.0,
+  "abnormal_count": 15,
   "abnormal_products": [
     {
       "product": "静电黑板贴",
-      "pay": 10104.6,
-      "ship": 10689.21,
-      "pay_orders": 1004,
-      "ship_orders": 944,
-      "unshipped_orders": 60
+      "pay": 12659.61,
+      "ship": 11480.36,
+      "pay_orders": 1202,
+      "ship_orders": 1016,
+      "unshipped_orders": 186
     },
     {
-      "product": "静电肤感",
-      "pay": 4783.27,
-      "ship": 4454.43,
-      "pay_orders": 209,
-      "ship_orders": 164,
-      "unshipped_orders": 45
-    },
-    {
-      "product": "开关贴",
-      "pay": 1354.94,
-      "ship": 1215.15,
-      "pay_orders": 107,
-      "ship_orders": 88,
-      "unshipped_orders": 19
-    },
-    {
-      "product": "透明款（弱粘OPP）",
-      "pay": 6301.37,
-      "ship": 6245.96,
-      "pay_orders": 216,
-      "ship_orders": 201,
-      "unshipped_orders": 15
+      "product": "墙面保护膜（静电款）",
+      "pay": 11303.57,
+      "ship": 9101.02,
+      "pay_orders": 553,
+      "ship_orders": 399,
+      "unshipped_orders": 154
     },
     {
       "product": "无胶白板贴",
-      "pay": 6641.35,
-      "ship": 7137.83,
-      "pay_orders": 396,
-      "ship_orders": 382,
-      "unshipped_orders": 14
-    },
-    {
-      "product": "油烟贴",
-      "pay": 2196.65,
-      "ship": 1956.7,
-      "pay_orders": 56,
-      "ship_orders": 46,
-      "unshipped_orders": 10
-    },
-    {
-      "product": "仿瓷砖贴",
-      "pay": 3498.43,
-      "ship": 5637.31,
-      "pay_orders": 37,
-      "ship_orders": 28,
-      "unshipped_orders": 9
-    },
-    {
-      "product": "待分配",
-      "pay": 444.22,
-      "ship": 359.7,
-      "pay_orders": 20,
-      "ship_orders": 11,
-      "unshipped_orders": 9
-    },
-    {
-      "product": "点断撕防油贴（静电款）",
-      "pay": 1324.76,
-      "ship": 1291.18,
-      "pay_orders": 83,
-      "ship_orders": 75,
-      "unshipped_orders": 8
-    },
-    {
-      "product": "带胶黑板",
-      "pay": 946.41,
-      "ship": 886.98,
-      "pay_orders": 45,
-      "ship_orders": 37,
-      "unshipped_orders": 8
+      "pay": 8726.31,
+      "ship": 7883.23,
+      "pay_orders": 491,
+      "ship_orders": 400,
+      "unshipped_orders": 91
     },
     {
       "product": "墙面保护膜（静电磨砂款）",
-      "pay": 7132.59,
-      "ship": 8063.82,
-      "pay_orders": 198,
-      "ship_orders": 191,
-      "unshipped_orders": 7
-    }
-  ],
-  "overshipped_products": [
-    {
-      "product": "墙面保护膜（静电款）",
-      "pay": 8809.88,
-      "ship": 11409.84,
-      "pay_orders": 437,
-      "ship_orders": 455,
-      "unshipped_orders": -18
-    },
-    {
-      "product": "带胶地毯",
-      "pay": 1749.61,
-      "ship": 2330.0,
-      "pay_orders": 62,
-      "ship_orders": 70,
-      "unshipped_orders": -8
-    },
-    {
-      "product": "未归入产品分表",
-      "pay": 550.27,
-      "ship": 539.53,
-      "pay_orders": 25,
-      "ship_orders": 32,
-      "unshipped_orders": -7
-    }
-  ],
-  "products": [
-    {
-      "product": "墙面保护膜（静电款）",
-      "pay": 8809.88,
-      "ship": 11409.84,
-      "pay_orders": 437,
-      "ship_orders": 455,
-      "unshipped_orders": -18,
-      "profit_margin": 29.2,
-      "profit_amt": 2395.99
+      "pay": 14056.59,
+      "ship": 9541.77,
+      "pay_orders": 311,
+      "ship_orders": 222,
+      "unshipped_orders": 89
     },
     {
       "product": "透明款（弱粘OPP）",
-      "pay": 6301.37,
-      "ship": 6245.96,
-      "pay_orders": 216,
-      "ship_orders": 201,
-      "unshipped_orders": 15,
-      "profit_margin": 28.9,
-      "profit_amt": 940.65
-    },
-    {
-      "product": "墙面保护膜（静电磨砂款）",
-      "pay": 7132.59,
-      "ship": 8063.82,
-      "pay_orders": 198,
-      "ship_orders": 191,
-      "unshipped_orders": 7,
-      "profit_margin": -3.2,
-      "profit_amt": 899.77
-    },
-    {
-      "product": "仿瓷砖贴",
-      "pay": 3498.43,
-      "ship": 5637.31,
-      "pay_orders": 37,
-      "ship_orders": 28,
-      "unshipped_orders": 9,
-      "profit_margin": 8.7,
-      "profit_amt": 896.13
+      "pay": 9729.61,
+      "ship": 7415.32,
+      "pay_orders": 320,
+      "ship_orders": 239,
+      "unshipped_orders": 81
     },
     {
       "product": "静电肤感",
-      "pay": 4783.27,
-      "ship": 4454.43,
-      "pay_orders": 209,
-      "ship_orders": 164,
-      "unshipped_orders": 45,
-      "profit_margin": 12.6,
-      "profit_amt": 537.85
-    },
-    {
-      "product": "带胶地毯",
-      "pay": 1749.61,
-      "ship": 2330.0,
-      "pay_orders": 62,
-      "ship_orders": 70,
-      "unshipped_orders": -8,
-      "profit_margin": 35.3,
-      "profit_amt": 393.24
-    },
-    {
-      "product": "无胶白板贴",
-      "pay": 6641.35,
-      "ship": 7137.83,
-      "pay_orders": 396,
-      "ship_orders": 382,
-      "unshipped_orders": 14,
-      "profit_margin": 6.2,
-      "profit_amt": 347.39
+      "pay": 5846.09,
+      "ship": 5220.57,
+      "pay_orders": 237,
+      "ship_orders": 190,
+      "unshipped_orders": 47
     },
     {
       "product": "身高贴",
-      "pay": 1663.08,
-      "ship": 1716.07,
-      "pay_orders": 93,
-      "ship_orders": 89,
-      "unshipped_orders": 4,
-      "profit_margin": 16.5,
-      "profit_amt": 283.74
-    },
-    {
-      "product": "家具膜",
-      "pay": 313.14,
-      "ship": 550.17,
-      "pay_orders": 12,
-      "ship_orders": 14,
-      "unshipped_orders": -2,
-      "profit_margin": 34.6,
-      "profit_amt": 233.23
-    },
-    {
-      "product": "待分配",
-      "pay": 444.22,
-      "ship": 359.7,
-      "pay_orders": 20,
-      "ship_orders": 11,
-      "unshipped_orders": 9,
-      "profit_margin": 59.7,
-      "profit_amt": 204.8
-    },
-    {
-      "product": "吸附异形猫抓贴 / 异形猫抓贴",
-      "pay": 1290.57,
-      "ship": 1220.01,
-      "pay_orders": 47,
-      "ship_orders": 42,
-      "unshipped_orders": 5,
-      "profit_margin": 15.3,
-      "profit_amt": 176.95
-    },
-    {
-      "product": "静电磨砂膜",
-      "pay": 27.1,
-      "ship": 195.22,
-      "pay_orders": 1,
-      "ship_orders": 5,
-      "unshipped_orders": -4,
-      "profit_margin": 60.5,
-      "profit_amt": 118.03
-    },
-    {
-      "product": "打印玻璃贴纸",
-      "pay": 398.16,
-      "ship": 526.43,
-      "pay_orders": 15,
-      "ship_orders": 15,
-      "unshipped_orders": 0,
-      "profit_margin": 20.4,
-      "profit_amt": 107.3
-    },
-    {
-      "product": "墙面保护膜（静电款） / 油烟贴",
-      "pay": 34.42,
-      "ship": 183.15,
-      "pay_orders": 1,
-      "ship_orders": 5,
-      "unshipped_orders": -4,
-      "profit_margin": 58.4,
-      "profit_amt": 106.92
-    },
-    {
-      "product": "油烟贴",
-      "pay": 2196.65,
-      "ship": 1956.7,
-      "pay_orders": 56,
-      "ship_orders": 46,
-      "unshipped_orders": 10,
-      "profit_margin": 5.1,
-      "profit_amt": 95.43
+      "pay": 2273.24,
+      "ship": 1779.95,
+      "pay_orders": 112,
+      "ship_orders": 85,
+      "unshipped_orders": 27
     },
     {
       "product": "点断撕防油贴（静电款）",
-      "pay": 1324.76,
-      "ship": 1291.18,
-      "pay_orders": 83,
-      "ship_orders": 75,
-      "unshipped_orders": 8,
-      "profit_margin": 5.7,
-      "profit_amt": 95.21
+      "pay": 1832.2,
+      "ship": 1628.47,
+      "pay_orders": 118,
+      "ship_orders": 95,
+      "unshipped_orders": 23
     },
     {
-      "product": "PVC贴纸",
-      "pay": 221.46,
-      "ship": 500.09,
-      "pay_orders": 7,
-      "ship_orders": 12,
-      "unshipped_orders": -5,
-      "profit_margin": 24.7,
-      "profit_amt": 82.93
-    },
-    {
-      "product": "带胶黑板",
-      "pay": 946.41,
-      "ship": 886.98,
-      "pay_orders": 45,
-      "ship_orders": 37,
-      "unshipped_orders": 8,
-      "profit_margin": 36.8,
-      "profit_amt": 76.23
-    },
-    {
-      "product": "吸附地毯",
-      "pay": 130.56,
-      "ship": 156.05,
-      "pay_orders": 4,
-      "ship_orders": 3,
-      "unshipped_orders": 1,
-      "profit_margin": 37.0,
-      "profit_amt": 57.22
-    },
-    {
-      "product": "异形猫抓贴",
-      "pay": 753.15,
-      "ship": 700.01,
-      "pay_orders": 30,
-      "ship_orders": 27,
-      "unshipped_orders": 3,
-      "profit_margin": 6.4,
-      "profit_amt": 57.2
+      "product": "油烟贴",
+      "pay": 3018.9,
+      "ship": 2307.37,
+      "pay_orders": 78,
+      "ship_orders": 56,
+      "unshipped_orders": 22
     },
     {
       "product": "开关贴",
-      "pay": 1354.94,
-      "ship": 1215.15,
-      "pay_orders": 107,
-      "ship_orders": 88,
-      "unshipped_orders": 19,
-      "profit_margin": 2.0,
-      "profit_amt": 36.4
+      "pay": 1595.72,
+      "ship": 1357.19,
+      "pay_orders": 124,
+      "ship_orders": 104,
+      "unshipped_orders": 20
     },
     {
-      "product": "水电井门贴纸",
-      "pay": 104.88,
-      "ship": 52.17,
-      "pay_orders": 2,
-      "ship_orders": 1,
-      "unshipped_orders": 1,
-      "profit_margin": 31.5,
-      "profit_amt": 16.44
+      "product": "打印地毯",
+      "pay": 4583.15,
+      "ship": 3178.3,
+      "pay_orders": 37,
+      "ship_orders": 21,
+      "unshipped_orders": 16
     },
     {
       "product": "电梯门贴纸",
-      "pay": 588.95,
-      "ship": 1055.65,
-      "pay_orders": 17,
-      "ship_orders": 22,
-      "unshipped_orders": -5,
-      "profit_margin": 0.8,
-      "profit_amt": 8.62
+      "pay": 1435.54,
+      "ship": 835.15,
+      "pay_orders": 31,
+      "ship_orders": 16,
+      "unshipped_orders": 15
     },
     {
-      "product": "PVC布纹墙贴",
-      "pay": 27.09,
-      "ship": 38.74,
-      "pay_orders": 2,
-      "ship_orders": 2,
-      "unshipped_orders": 0,
-      "profit_margin": 15.2,
-      "profit_amt": 5.87
+      "product": "带胶地毯",
+      "pay": 3510.01,
+      "ship": 3147.99,
+      "pay_orders": 87,
+      "ship_orders": 76,
+      "unshipped_orders": 11
     },
     {
-      "product": "新年小窗花",
+      "product": "PVC贴纸",
+      "pay": 855.26,
+      "ship": 362.24,
+      "pay_orders": 22,
+      "ship_orders": 15,
+      "unshipped_orders": 7
+    },
+    {
+      "product": "仿瓷砖贴",
+      "pay": 1609.95,
+      "ship": 1884.0,
+      "pay_orders": 34,
+      "ship_orders": 28,
+      "unshipped_orders": 6
+    }
+  ],
+  "overshipped_products": [],
+  "products": [
+    {
+      "product": "透明款（弱粘OPP）",
+      "pay": 9729.61,
+      "ship": 7415.32,
+      "pay_orders": 320,
+      "ship_orders": 239,
+      "unshipped_orders": 81,
+      "profit_margin": 23.1,
+      "profit_amt": 1251.86
+    },
+    {
+      "product": "静电肤感",
+      "pay": 5846.09,
+      "ship": 5220.57,
+      "pay_orders": 237,
+      "ship_orders": 190,
+      "unshipped_orders": 47,
+      "profit_margin": 21.6,
+      "profit_amt": 1098.02
+    },
+    {
+      "product": "墙面保护膜（静电磨砂款）",
+      "pay": 14056.59,
+      "ship": 9541.77,
+      "pay_orders": 311,
+      "ship_orders": 222,
+      "unshipped_orders": 89,
+      "profit_margin": 16.7,
+      "profit_amt": 878.36
+    },
+    {
+      "product": "带胶地毯",
+      "pay": 3510.01,
+      "ship": 3147.99,
+      "pay_orders": 87,
+      "ship_orders": 76,
+      "unshipped_orders": 11,
+      "profit_margin": 18.5,
+      "profit_amt": 583.61
+    },
+    {
+      "product": "打印地毯",
+      "pay": 4583.15,
+      "ship": 3178.3,
+      "pay_orders": 37,
+      "ship_orders": 21,
+      "unshipped_orders": 16,
+      "profit_margin": 35.4,
+      "profit_amt": 430.84
+    },
+    {
+      "product": "墙面保护膜（静电款）",
+      "pay": 11303.57,
+      "ship": 9101.02,
+      "pay_orders": 553,
+      "ship_orders": 399,
+      "unshipped_orders": 154,
+      "profit_margin": 21.1,
+      "profit_amt": 231.99
+    },
+    {
+      "product": "身高贴",
+      "pay": 2273.24,
+      "ship": 1779.95,
+      "pay_orders": 112,
+      "ship_orders": 85,
+      "unshipped_orders": 27,
+      "profit_margin": 12.9,
+      "profit_amt": 230.04
+    },
+    {
+      "product": "吸附异形猫抓贴 / 异形猫抓贴",
+      "pay": 1290.14,
+      "ship": 1382.04,
+      "pay_orders": 40,
+      "ship_orders": 44,
+      "unshipped_orders": -4,
+      "profit_margin": 16.0,
+      "profit_amt": 222.52
+    },
+    {
+      "product": "打印玻璃贴纸",
+      "pay": 823.6,
+      "ship": 716.53,
+      "pay_orders": 23,
+      "ship_orders": 19,
+      "unshipped_orders": 4,
+      "profit_margin": 20.7,
+      "profit_amt": 148.36
+    },
+    {
+      "product": "异形猫抓贴",
+      "pay": 954.68,
+      "ship": 926.59,
+      "pay_orders": 34,
+      "ship_orders": 31,
+      "unshipped_orders": 3,
+      "profit_margin": 6.8,
+      "profit_amt": 138.47
+    },
+    {
+      "product": "家具膜",
+      "pay": 582.12,
+      "ship": 523.03,
+      "pay_orders": 15,
+      "ship_orders": 12,
+      "unshipped_orders": 3,
+      "profit_margin": 7.7,
+      "profit_amt": 113.91
+    },
+    {
+      "product": "隔热膜",
+      "pay": 171.9,
+      "ship": 146.92,
+      "pay_orders": 4,
+      "ship_orders": 3,
+      "unshipped_orders": 1,
+      "profit_margin": 31.3,
+      "profit_amt": 84.31
+    },
+    {
+      "product": "点断撕防油贴（静电款）",
+      "pay": 1832.2,
+      "ship": 1628.47,
+      "pay_orders": 118,
+      "ship_orders": 95,
+      "unshipped_orders": 23,
+      "profit_margin": -33.4,
+      "profit_amt": 69.12
+    },
+    {
+      "product": "吸附地毯",
+      "pay": 341.77,
+      "ship": 274.97,
+      "pay_orders": 10,
+      "ship_orders": 6,
+      "unshipped_orders": 4,
+      "profit_margin": 21.8,
+      "profit_amt": 54.88
+    },
+    {
+      "product": "待分配",
+      "pay": 406.0,
+      "ship": 306.52,
+      "pay_orders": 20,
+      "ship_orders": 19,
+      "unshipped_orders": 1,
+      "profit_margin": -112.6,
+      "profit_amt": 49.84
+    },
+    {
+      "product": "开关贴",
+      "pay": 1595.72,
+      "ship": 1357.19,
+      "pay_orders": 124,
+      "ship_orders": 104,
+      "unshipped_orders": 20,
+      "profit_margin": 3.1,
+      "profit_amt": 38.34
+    },
+    {
+      "product": "水电井门贴纸",
       "pay": 0.0,
-      "ship": 12.03,
+      "ship": 52.71,
       "pay_orders": 0,
       "ship_orders": 1,
       "unshipped_orders": -1,
-      "profit_margin": 22.2,
-      "profit_amt": 2.67
+      "profit_margin": 41.3,
+      "profit_amt": 21.79
     },
     {
-      "product": "消防栓贴纸",
+      "product": "墙面保护膜（静电款） / 油烟贴",
+      "pay": 137.9,
+      "ship": 42.92,
+      "pay_orders": 4,
+      "ship_orders": 1,
+      "unshipped_orders": 3,
+      "profit_margin": 41.6,
+      "profit_amt": 17.87
+    },
+    {
+      "product": "带胶黑板",
+      "pay": 605.07,
+      "ship": 705.81,
+      "pay_orders": 36,
+      "ship_orders": 38,
+      "unshipped_orders": -2,
+      "profit_margin": 2.4,
+      "profit_amt": 17.13
+    },
+    {
+      "product": "pvc窗贴",
+      "pay": 71.02,
+      "ship": 86.94,
+      "pay_orders": 3,
+      "ship_orders": 4,
+      "unshipped_orders": -1,
+      "profit_margin": 15.6,
+      "profit_amt": 13.57
+    },
+    {
+      "product": "清库存",
+      "pay": 18.62,
+      "ship": 18.62,
+      "pay_orders": 1,
+      "ship_orders": 1,
+      "unshipped_orders": 0,
+      "profit_margin": 34.9,
+      "profit_amt": 6.5
+    },
+    {
+      "product": "家具膜 / 油烟贴",
       "pay": 0.0,
       "ship": 0.0,
       "pay_orders": 0,
       "ship_orders": 0,
       "unshipped_orders": 0,
       "profit_margin": null,
-      "profit_amt": -0.57
+      "profit_amt": -0.23
+    },
+    {
+      "product": "静电撕拉白板",
+      "pay": 0.0,
+      "ship": 0.0,
+      "pay_orders": 0,
+      "ship_orders": 0,
+      "unshipped_orders": 0,
+      "profit_margin": null,
+      "profit_amt": -0.38
+    },
+    {
+      "product": "PVC布纹墙贴",
+      "pay": 0.0,
+      "ship": 0.0,
+      "pay_orders": 0,
+      "ship_orders": 0,
+      "unshipped_orders": 0,
+      "profit_margin": null,
+      "profit_amt": -0.5
     },
     {
       "product": "烫金美边贴",
@@ -392,27 +379,47 @@
       "ship_orders": 0,
       "unshipped_orders": 0,
       "profit_margin": null,
-      "profit_amt": -0.82
-    },
-    {
-      "product": "三联画",
-      "pay": 4.79,
-      "ship": 4.79,
-      "pay_orders": 1,
-      "ship_orders": 1,
-      "unshipped_orders": 0,
-      "profit_margin": -46.0,
-      "profit_amt": -2.21
+      "profit_amt": -0.99
     },
     {
       "product": "吸附地毯 / 墙面保护膜（静电款） / 油烟贴",
+      "pay": 11.9,
+      "ship": 11.9,
+      "pay_orders": 1,
+      "ship_orders": 1,
+      "unshipped_orders": 0,
+      "profit_margin": -12.3,
+      "profit_amt": -1.46
+    },
+    {
+      "product": "新年小窗花",
+      "pay": 9.05,
+      "ship": 5.68,
+      "pay_orders": 2,
+      "ship_orders": 1,
+      "unshipped_orders": 1,
+      "profit_margin": -28.5,
+      "profit_amt": -1.62
+    },
+    {
+      "product": "静电磨砂膜",
       "pay": 0.0,
       "ship": 0.0,
       "pay_orders": 0,
       "ship_orders": 0,
       "unshipped_orders": 0,
       "profit_margin": null,
-      "profit_amt": -2.78
+      "profit_amt": -1.92
+    },
+    {
+      "product": "消防栓贴纸",
+      "pay": 0.0,
+      "ship": 0.0,
+      "pay_orders": 0,
+      "ship_orders": 0,
+      "unshipped_orders": 0,
+      "profit_margin": null,
+      "profit_amt": -11.88
     },
     {
       "product": "格栅墙贴",
@@ -422,77 +429,107 @@
       "ship_orders": 0,
       "unshipped_orders": 0,
       "profit_margin": null,
-      "profit_amt": -4.51
+      "profit_amt": -13.45
     },
     {
-      "product": "吸附地毯 / 墙面保护膜（静电款） / 油烟贴 / 节庆窗贴",
-      "pay": 37.88,
-      "ship": 80.5,
-      "pay_orders": 2,
-      "ship_orders": 2,
-      "unshipped_orders": 0,
-      "profit_margin": -9.7,
-      "profit_amt": -7.79
+      "product": "无胶白板贴",
+      "pay": 8726.31,
+      "ship": 7883.23,
+      "pay_orders": 491,
+      "ship_orders": 400,
+      "unshipped_orders": 91,
+      "profit_margin": -0.9,
+      "profit_amt": -18.95
     },
     {
       "product": "木纹贴纸",
-      "pay": 24.06,
-      "ship": 13.9,
-      "pay_orders": 2,
-      "ship_orders": 1,
-      "unshipped_orders": 1,
-      "profit_margin": -82.5,
-      "profit_amt": -11.46
-    },
-    {
-      "product": "pvc窗贴",
-      "pay": 78.17,
-      "ship": 42.9,
-      "pay_orders": 7,
-      "ship_orders": 4,
-      "unshipped_orders": 3,
-      "profit_margin": -29.5,
-      "profit_amt": -19.55
+      "pay": 56.16,
+      "ship": 36.67,
+      "pay_orders": 3,
+      "ship_orders": 3,
+      "unshipped_orders": 0,
+      "profit_margin": -62.2,
+      "profit_amt": -22.81
     },
     {
       "product": "节庆窗贴",
-      "pay": 251.09,
-      "ship": 202.04,
-      "pay_orders": 9,
-      "ship_orders": 10,
-      "unshipped_orders": -1,
-      "profit_margin": -92.0,
-      "profit_amt": -34.82
+      "pay": 57.67,
+      "ship": 117.72,
+      "pay_orders": 3,
+      "ship_orders": 5,
+      "unshipped_orders": -2,
+      "profit_margin": -1.2,
+      "profit_amt": -25.75
     },
     {
-      "product": "打印地毯",
-      "pay": 1000.45,
-      "ship": 1254.77,
-      "pay_orders": 17,
-      "ship_orders": 12,
-      "unshipped_orders": 5,
-      "profit_margin": -12.0,
-      "profit_amt": -150.79
+      "product": "电梯门贴纸",
+      "pay": 1435.54,
+      "ship": 835.15,
+      "pay_orders": 31,
+      "ship_orders": 16,
+      "unshipped_orders": 15,
+      "profit_margin": -4.4,
+      "profit_amt": -36.59
     },
     {
-      "product": "静电黑板贴",
-      "pay": 10104.6,
-      "ship": 10689.21,
-      "pay_orders": 1004,
-      "ship_orders": 944,
-      "unshipped_orders": 60,
-      "profit_margin": 4.5,
-      "profit_amt": -307.11
+      "product": "油烟贴",
+      "pay": 3018.9,
+      "ship": 2307.37,
+      "pay_orders": 78,
+      "ship_orders": 56,
+      "unshipped_orders": 22,
+      "profit_margin": -1.7,
+      "profit_amt": -44.36
+    },
+    {
+      "product": "吸附地毯 / 墙面保护膜（静电款） / 油烟贴 / 节庆窗贴",
+      "pay": 21.06,
+      "ship": 0.0,
+      "pay_orders": 1,
+      "ship_orders": 0,
+      "unshipped_orders": 1,
+      "profit_margin": null,
+      "profit_amt": -72.13
+    },
+    {
+      "product": "PVC贴纸",
+      "pay": 855.26,
+      "ship": 362.24,
+      "pay_orders": 22,
+      "ship_orders": 15,
+      "unshipped_orders": 7,
+      "profit_margin": -4.9,
+      "profit_amt": -83.29
     },
     {
       "product": "未归入产品分表",
-      "pay": 550.27,
-      "ship": 539.53,
-      "pay_orders": 25,
-      "ship_orders": 32,
-      "unshipped_orders": -7,
-      "profit_margin": -86.3,
-      "profit_amt": -472.36
+      "pay": 451.19,
+      "ship": 596.59,
+      "pay_orders": 23,
+      "ship_orders": 28,
+      "unshipped_orders": -5,
+      "profit_margin": -89.0,
+      "profit_amt": -650.14
+    },
+    {
+      "product": "静电黑板贴",
+      "pay": 12659.61,
+      "ship": 11480.36,
+      "pay_orders": 1202,
+      "ship_orders": 1016,
+      "unshipped_orders": 186,
+      "profit_margin": 13.4,
+      "profit_amt": -660.05
+    },
+    {
+      "product": "仿瓷砖贴",
+      "pay": 1609.95,
+      "ship": 1884.0,
+      "pay_orders": 34,
+      "ship_orders": 28,
+      "unshipped_orders": 6,
+      "profit_margin": 33.1,
+      "profit_amt": -1863.35
     }
   ]
 }

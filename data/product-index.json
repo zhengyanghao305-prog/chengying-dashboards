@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T18:57:22",
-  "total": 79,
+  "updated": "2026-12-19T08:53:03",
+  "total": 88,
   "products": [
     {
       "name": "2改静电白板czn比价SLYL2.56(预估保本3.10)6.12",
@@ -46,22 +46,79 @@
     },
     {
       "name": "PVC贴纸",
-      "platforms": [],
-      "profit_daily": {},
-      "latest_profit": {},
+      "platforms": [
+        "天猫",
+        "拼多多"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 355.1,
+            "ship": 1402.04,
+            "margin": 55.4,
+            "profit_amt": 776.52
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 12.8,
+            "ship": 0.0,
+            "margin": null,
+            "profit_amt": 0.0
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 355.1,
+          "ship": 1402.04,
+          "margin": 55.4,
+          "profit_amt": 776.52,
+          "profit_pct": 54.8
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 12.8,
+          "ship": 0.0,
+          "margin": null,
+          "profit_amt": 0.0,
+          "profit_pct": -0.0
+        }
+      },
       "ad_roi": null,
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
-      "ship_status": {
-        "pay_orders": 24,
-        "ship_orders": 10,
-        "unshipped_orders": 14,
-        "pay": 1299.45,
-        "ship": -39.77
-      }
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 20,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 17,
+          "total": 18
+        }
+      },
+      "avg_margin": 55.4,
+      "ship_status": null
     },
     {
       "name": "TM004，定价1，R：1.68",
@@ -144,6 +201,53 @@
       "trend_summary": {},
       "wow": {},
       "ranking": {},
+      "avg_margin": null,
+      "ship_status": null
+    },
+    {
+      "name": "pvc窗贴",
+      "platforms": [
+        "天猫"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 19.57,
+            "ship": 0.0,
+            "margin": null,
+            "profit_amt": 0.0
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 19.57,
+          "ship": 0.0,
+          "margin": null,
+          "profit_amt": 0.0,
+          "profit_pct": 0.0
+        }
+      },
+      "ad_roi": null,
+      "trend_daily": {},
+      "trend_summary": {},
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 25,
+          "total": 28
+        }
+      },
       "avg_margin": null,
       "ship_status": null
     },
@@ -276,22 +380,49 @@
     {
       "name": "仿瓷砖贴",
       "platforms": [
+        "天猫",
         "拼多多"
       ],
-      "profit_daily": {},
-      "latest_profit": {},
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 3945.49,
+            "ship": 2136.69,
+            "margin": -100.1,
+            "profit_amt": -2138.45
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 460.26,
+            "ship": 0.0,
+            "margin": null,
+            "profit_amt": 0.0
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 3945.49,
+          "ship": 2136.69,
+          "margin": -100.1,
+          "profit_amt": -2138.45,
+          "profit_pct": -151.0
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 460.26,
+          "ship": 0.0,
+          "margin": null,
+          "profit_amt": 0.0,
+          "profit_pct": -0.0
+        }
+      },
       "ad_roi": {
         "daily_series": [
-          {
-            "date": "2026-12-04",
-            "cost": 87.17,
-            "gmv": 459.02,
-            "roi": 5.27,
-            "orders": 2,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
           {
             "date": "2026-12-05",
             "cost": 1.13,
@@ -393,47 +524,186 @@
             "ctr": 0
           }
         ],
-        "total_cost": 630.14,
-        "total_gmv": 3198.8,
-        "blended_roi": 5.08,
-        "total_orders": 4,
+        "total_cost": 542.97,
+        "total_gmv": 2739.78,
+        "blended_roi": 5.05,
+        "total_orders": 2,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 630.14,
-            "gmv": 3198.8,
-            "roi": 5.08,
-            "orders": 4
+            "cost": 542.97,
+            "gmv": 2739.78,
+            "roi": 5.05,
+            "orders": 2
           }
         ],
-        "active_days": 11
+        "active_days": 10
       },
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
-      "ship_status": null
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 4,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 9,
+          "total": 18
+        }
+      },
+      "avg_margin": -100.1,
+      "ship_status": {
+        "pay_orders": 47,
+        "ship_orders": 28,
+        "unshipped_orders": 19,
+        "pay": 4405.75,
+        "ship": 2136.69
+      }
+    },
+    {
+      "name": "吸附地毯",
+      "platforms": [
+        "天猫",
+        "拼多多"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 826.05,
+            "ship": 544.53,
+            "margin": 20.8,
+            "profit_amt": 113.19
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 247.75,
+            "ship": 109.25,
+            "margin": 47.5,
+            "profit_amt": 51.89
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 826.05,
+          "ship": 544.53,
+          "margin": 20.8,
+          "profit_amt": 113.19,
+          "profit_pct": 8.0
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 247.75,
+          "ship": 109.25,
+          "margin": 47.5,
+          "profit_amt": 51.89,
+          "profit_pct": -12.3
+        }
+      },
+      "ad_roi": null,
+      "trend_daily": {},
+      "trend_summary": {},
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 13,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 12,
+          "total": 18
+        }
+      },
+      "avg_margin": 34.1,
+      "ship_status": {
+        "pay_orders": 17,
+        "ship_orders": 11,
+        "unshipped_orders": 6,
+        "pay": 1073.8,
+        "ship": 653.78
+      }
     },
     {
       "name": "吸附异形猫抓贴",
       "platforms": [
+        "天猫",
         "拼多多"
       ],
-      "profit_daily": {},
-      "latest_profit": {},
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 482.07,
+            "ship": 348.86,
+            "margin": -4.1,
+            "profit_amt": -14.27
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 920.64,
+            "ship": 988.31,
+            "margin": 13.8,
+            "profit_amt": 136.36
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 482.07,
+          "ship": 348.86,
+          "margin": -4.1,
+          "profit_amt": -14.27,
+          "profit_pct": -1.0
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 920.64,
+          "ship": 988.31,
+          "margin": 13.8,
+          "profit_amt": 136.36,
+          "profit_pct": -32.3
+        }
+      },
       "ad_roi": {
         "daily_series": [
-          {
-            "date": "2026-12-04",
-            "cost": 233.16,
-            "gmv": 812.3,
-            "roi": 3.48,
-            "orders": 5,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
           {
             "date": "2026-12-05",
             "cost": 284.41,
@@ -545,46 +815,51 @@
             "ctr": 0
           }
         ],
-        "total_cost": 2485.61,
-        "total_gmv": 8642.21,
+        "total_cost": 2252.45,
+        "total_gmv": 7829.91,
         "blended_roi": 3.48,
-        "total_orders": 37,
+        "total_orders": 32,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 2485.61,
-            "gmv": 8642.21,
+            "cost": 2252.45,
+            "gmv": 7829.91,
             "roi": 3.48,
-            "orders": 37
+            "orders": 32
           }
         ],
-        "active_days": 12
+        "active_days": 11
       },
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 19,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 6,
+          "total": 18
+        }
+      },
+      "avg_margin": 4.9,
       "ship_status": null
-    },
-    {
-      "name": "吸附异形猫抓贴/异形猫抓贴",
-      "platforms": [],
-      "profit_daily": {},
-      "latest_profit": {},
-      "ad_roi": null,
-      "trend_daily": {},
-      "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
-      "ship_status": {
-        "pay_orders": 51,
-        "ship_orders": 38,
-        "unshipped_orders": 13,
-        "pay": 1383.24,
-        "ship": 1062.02
-      }
     },
     {
       "name": "吸附猫抓贴lsq1.439.25",
@@ -757,22 +1032,49 @@
     {
       "name": "墙面保护膜(静电款)",
       "platforms": [
+        "天猫",
         "拼多多"
       ],
-      "profit_daily": {},
-      "latest_profit": {},
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 8853.81,
+            "ship": 8403.76,
+            "margin": -5.9,
+            "profit_amt": -497.43
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 547.89,
+            "ship": 494.58,
+            "margin": 39.4,
+            "profit_amt": 195.09
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 8853.81,
+          "ship": 8403.76,
+          "margin": -5.9,
+          "profit_amt": -497.43,
+          "profit_pct": -35.1
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 547.89,
+          "ship": 494.58,
+          "margin": 39.4,
+          "profit_amt": 195.09,
+          "profit_pct": -46.2
+        }
+      },
       "ad_roi": {
         "daily_series": [
-          {
-            "date": "2026-12-04",
-            "cost": 34.95,
-            "gmv": 109.91,
-            "roi": 3.14,
-            "orders": 0,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
           {
             "date": "2026-12-05",
             "cost": 8.76,
@@ -884,53 +1186,104 @@
             "ctr": 0
           }
         ],
-        "total_cost": 298.43,
-        "total_gmv": 666.44,
-        "blended_roi": 2.23,
+        "total_cost": 263.48,
+        "total_gmv": 556.53,
+        "blended_roi": 2.11,
         "total_orders": 7,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 298.43,
-            "gmv": 666.44,
-            "roi": 2.23,
+            "cost": 263.48,
+            "gmv": 556.53,
+            "roi": 2.11,
             "orders": 7
           }
         ],
-        "active_days": 12
+        "active_days": 11
       },
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 1,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 8,
+          "total": 18
+        }
+      },
+      "avg_margin": 16.8,
       "ship_status": {
-        "pay_orders": 441,
-        "ship_orders": 417,
-        "unshipped_orders": 24,
-        "pay": 8929.85,
-        "ship": 9864.9
+        "pay_orders": 457,
+        "ship_orders": 409,
+        "unshipped_orders": 48,
+        "pay": 9401.7,
+        "ship": 8898.34
       }
     },
     {
       "name": "墙面保护膜(静电磨砂款)",
       "platforms": [
+        "天猫",
         "拼多多"
       ],
-      "profit_daily": {},
-      "latest_profit": {},
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 6943.83,
+            "ship": 6535.73,
+            "margin": 7.9,
+            "profit_amt": 517.76
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 400.69,
+            "ship": 210.24,
+            "margin": -27.5,
+            "profit_amt": -57.91
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 6943.83,
+          "ship": 6535.73,
+          "margin": 7.9,
+          "profit_amt": 517.76,
+          "profit_pct": 36.6
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 400.69,
+          "ship": 210.24,
+          "margin": -27.5,
+          "profit_amt": -57.91,
+          "profit_pct": 13.7
+        }
+      },
       "ad_roi": {
         "daily_series": [
-          {
-            "date": "2026-12-04",
-            "cost": 31.72,
-            "gmv": 106.65,
-            "roi": 3.36,
-            "orders": 0,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
           {
             "date": "2026-12-05",
             "cost": 66.82,
@@ -1042,27 +1395,57 @@
             "ctr": 0
           }
         ],
-        "total_cost": 917.62,
-        "total_gmv": 3170.52,
+        "total_cost": 885.9,
+        "total_gmv": 3063.87,
         "blended_roi": 3.46,
         "total_orders": 15,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 917.62,
-            "gmv": 3170.52,
+            "cost": 885.9,
+            "gmv": 3063.87,
             "roi": 3.46,
             "orders": 15
           }
         ],
-        "active_days": 12
+        "active_days": 11
       },
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
-      "ship_status": null
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 2,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 10,
+          "total": 18
+        }
+      },
+      "avg_margin": -9.8,
+      "ship_status": {
+        "pay_orders": 201,
+        "ship_orders": 170,
+        "unshipped_orders": 31,
+        "pay": 7344.52,
+        "ship": 6745.97
+      }
     },
     {
       "name": "定价2，强付费。R：2.51.53",
@@ -1109,10 +1492,47 @@
     {
       "name": "家具膜",
       "platforms": [
+        "天猫",
         "拼多多"
       ],
-      "profit_daily": {},
-      "latest_profit": {},
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 244.35,
+            "ship": 660.87,
+            "margin": 53.3,
+            "profit_amt": 352.07
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 326.55,
+            "ship": 385.56,
+            "margin": 17.8,
+            "profit_amt": 68.48
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 244.35,
+          "ship": 660.87,
+          "margin": 53.3,
+          "profit_amt": 352.07,
+          "profit_pct": 24.9
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 326.55,
+          "ship": 385.56,
+          "margin": 17.8,
+          "profit_amt": 68.48,
+          "profit_pct": -16.2
+        }
+      },
       "ad_roi": {
         "daily_series": [
           {
@@ -1233,9 +1653,33 @@
       },
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 22,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 11,
+          "total": 18
+        }
+      },
+      "avg_margin": 35.5,
       "ship_status": null
     },
     {
@@ -1282,41 +1726,161 @@
     },
     {
       "name": "带胶地毯",
-      "platforms": [],
-      "profit_daily": {},
-      "latest_profit": {},
+      "platforms": [
+        "天猫",
+        "拼多多"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 2129.96,
+            "ship": 2147.97,
+            "margin": 2.2,
+            "profit_amt": 46.32
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 26.8,
+            "ship": 0.0,
+            "margin": null,
+            "profit_amt": 0.0
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 2129.96,
+          "ship": 2147.97,
+          "margin": 2.2,
+          "profit_amt": 46.32,
+          "profit_pct": 3.3
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 26.8,
+          "ship": 0.0,
+          "margin": null,
+          "profit_amt": 0.0,
+          "profit_pct": -0.0
+        }
+      },
       "ad_roi": null,
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 7,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 14,
+          "total": 18
+        }
+      },
+      "avg_margin": 2.2,
       "ship_status": {
-        "pay_orders": 65,
-        "ship_orders": 58,
-        "unshipped_orders": 7,
-        "pay": 2477.65,
-        "ship": 2089.56
+        "pay_orders": 90,
+        "ship_orders": 52,
+        "unshipped_orders": 38,
+        "pay": 2156.76,
+        "ship": 2147.97
       }
     },
     {
       "name": "带胶黑板",
-      "platforms": [],
-      "profit_daily": {},
-      "latest_profit": {},
+      "platforms": [
+        "天猫",
+        "拼多多"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 625.94,
+            "ship": 956.31,
+            "margin": 32.1,
+            "profit_amt": 307.39
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 16.11,
+            "ship": 16.11,
+            "margin": 46.8,
+            "profit_amt": 7.54
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 625.94,
+          "ship": 956.31,
+          "margin": 32.1,
+          "profit_amt": 307.39,
+          "profit_pct": 21.7
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 16.11,
+          "ship": 16.11,
+          "margin": 46.8,
+          "profit_amt": 7.54,
+          "profit_pct": -1.8
+        }
+      },
       "ad_roi": null,
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
-      "ship_status": {
-        "pay_orders": 35,
-        "ship_orders": 29,
-        "unshipped_orders": 6,
-        "pay": 959.07,
-        "ship": 795.69
-      }
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 18,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 15,
+          "total": 18
+        }
+      },
+      "avg_margin": 39.5,
+      "ship_status": null
     },
     {
       "name": "幕布营销比价辰光，R：1.77\n7.10",
@@ -1363,22 +1927,49 @@
     {
       "name": "开关贴",
       "platforms": [
+        "天猫",
         "拼多多"
       ],
-      "profit_daily": {},
-      "latest_profit": {},
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 800.23,
+            "ship": 739.62,
+            "margin": 16.9,
+            "profit_amt": 125.05
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 605.36,
+            "ship": 676.19,
+            "margin": 3.8,
+            "profit_amt": 25.43
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 800.23,
+          "ship": 739.62,
+          "margin": 16.9,
+          "profit_amt": 125.05,
+          "profit_pct": 8.8
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 605.36,
+          "ship": 676.19,
+          "margin": 3.8,
+          "profit_amt": 25.43,
+          "profit_pct": -6.0
+        }
+      },
       "ad_roi": {
         "daily_series": [
-          {
-            "date": "2026-12-04",
-            "cost": 242.33,
-            "gmv": 652.93,
-            "roi": 2.69,
-            "orders": 12,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
           {
             "date": "2026-12-05",
             "cost": 249.11,
@@ -1490,26 +2081,50 @@
             "ctr": 0
           }
         ],
-        "total_cost": 3203.34,
-        "total_gmv": 8827.69,
+        "total_cost": 2961.01,
+        "total_gmv": 8174.76,
         "blended_roi": 2.76,
-        "total_orders": 79,
+        "total_orders": 67,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 3203.34,
-            "gmv": 8827.69,
+            "cost": 2961.01,
+            "gmv": 8174.76,
             "roi": 2.76,
-            "orders": 79
+            "orders": 67
           }
         ],
-        "active_days": 12
+        "active_days": 11
       },
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 14,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 7,
+          "total": 18
+        }
+      },
+      "avg_margin": 10.3,
       "ship_status": null
     },
     {
@@ -1809,22 +2424,49 @@
     {
       "name": "异形猫抓贴",
       "platforms": [
+        "天猫",
         "拼多多"
       ],
-      "profit_daily": {},
-      "latest_profit": {},
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 1035.4,
+            "ship": 1042.97,
+            "margin": 20.0,
+            "profit_amt": 208.55
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 1102.01,
+            "ship": 1088.1,
+            "margin": 10.9,
+            "profit_amt": 118.76
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 1035.4,
+          "ship": 1042.97,
+          "margin": 20.0,
+          "profit_amt": 208.55,
+          "profit_pct": 14.7
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 1102.01,
+          "ship": 1088.1,
+          "margin": 10.9,
+          "profit_amt": 118.76,
+          "profit_pct": -28.2
+        }
+      },
       "ad_roi": {
         "daily_series": [
-          {
-            "date": "2026-12-04",
-            "cost": 9.99,
-            "gmv": 53.0,
-            "roi": 5.31,
-            "orders": 0,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
           {
             "date": "2026-12-05",
             "cost": 18.11,
@@ -1936,26 +2578,50 @@
             "ctr": 0
           }
         ],
-        "total_cost": 315.86,
-        "total_gmv": 1363.99,
-        "blended_roi": 4.32,
+        "total_cost": 305.87,
+        "total_gmv": 1310.99,
+        "blended_roi": 4.29,
         "total_orders": 6,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 315.86,
-            "gmv": 1363.99,
-            "roi": 4.32,
+            "cost": 305.87,
+            "gmv": 1310.99,
+            "roi": 4.29,
             "orders": 6
           }
         ],
-        "active_days": 12
+        "active_days": 11
       },
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 12,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 5,
+          "total": 18
+        }
+      },
+      "avg_margin": 15.4,
       "ship_status": null
     },
     {
@@ -2043,23 +2709,127 @@
       "ship_status": null
     },
     {
-      "name": "打印地毯",
-      "platforms": [],
-      "profit_daily": {},
-      "latest_profit": {},
+      "name": "待分配",
+      "platforms": [
+        "天猫",
+        "拼多多"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 656.78,
+            "ship": 676.88,
+            "margin": 60.1,
+            "profit_amt": 407.11
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 13.0,
+            "ship": 13.0,
+            "margin": -11.0,
+            "profit_amt": -1.43
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 656.78,
+          "ship": 676.88,
+          "margin": 60.1,
+          "profit_amt": 407.11,
+          "profit_pct": 28.7
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 13.0,
+          "ship": 13.0,
+          "margin": -11.0,
+          "profit_amt": -1.43,
+          "profit_pct": 0.3
+        }
+      },
       "ad_roi": null,
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
-      "ship_status": {
-        "pay_orders": 28,
-        "ship_orders": 22,
-        "unshipped_orders": 6,
-        "pay": 1342.03,
-        "ship": 2301.81
-      }
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 17,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 16,
+          "total": 18
+        }
+      },
+      "avg_margin": 24.6,
+      "ship_status": null
+    },
+    {
+      "name": "打印地毯",
+      "platforms": [
+        "天猫"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 3060.87,
+            "ship": 2655.7,
+            "margin": 13.1,
+            "profit_amt": 347.96
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 3060.87,
+          "ship": 2655.7,
+          "margin": 13.1,
+          "profit_amt": 347.96,
+          "profit_pct": 24.6
+        }
+      },
+      "ad_roi": null,
+      "trend_daily": {},
+      "trend_summary": {},
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 5,
+          "total": 28
+        }
+      },
+      "avg_margin": 13.1,
+      "ship_status": null
     },
     {
       "name": "打印点断撕单张lsq1.5412.03",
@@ -2101,6 +2871,53 @@
       "wow": {},
       "ranking": {},
       "avg_margin": null,
+      "ship_status": null
+    },
+    {
+      "name": "打印玻璃贴纸",
+      "platforms": [
+        "天猫"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 731.49,
+            "ship": 600.12,
+            "margin": 18.1,
+            "profit_amt": 108.55
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 731.49,
+          "ship": 600.12,
+          "margin": 18.1,
+          "profit_amt": 108.55,
+          "profit_pct": 7.7
+        }
+      },
+      "ad_roi": null,
+      "trend_daily": {},
+      "trend_summary": {},
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 15,
+          "total": 28
+        }
+      },
+      "avg_margin": 18.1,
       "ship_status": null
     },
     {
@@ -2185,6 +3002,53 @@
       "wow": {},
       "ranking": {},
       "avg_margin": null,
+      "ship_status": null
+    },
+    {
+      "name": "新年小窗花",
+      "platforms": [
+        "天猫"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 12.03,
+            "ship": 21.95,
+            "margin": -45.0,
+            "profit_amt": -9.88
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 12.03,
+          "ship": 21.95,
+          "margin": -45.0,
+          "profit_amt": -9.88,
+          "profit_pct": -0.7
+        }
+      },
+      "ad_roi": null,
+      "trend_daily": {},
+      "trend_summary": {},
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 26,
+          "total": 28
+        }
+      },
+      "avg_margin": -45.0,
       "ship_status": null
     },
     {
@@ -2334,22 +3198,49 @@
     {
       "name": "无胶白板贴",
       "platforms": [
+        "天猫",
         "拼多多"
       ],
-      "profit_daily": {},
-      "latest_profit": {},
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 2129.98,
+            "ship": 2557.84,
+            "margin": 21.8,
+            "profit_amt": 557.9
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 3580.34,
+            "ship": 3557.38,
+            "margin": -10.3,
+            "profit_amt": -365.0
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 2129.98,
+          "ship": 2557.84,
+          "margin": 21.8,
+          "profit_amt": 557.9,
+          "profit_pct": 39.4
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 3580.34,
+          "ship": 3557.38,
+          "margin": -10.3,
+          "profit_amt": -365.0,
+          "profit_pct": 86.5
+        }
+      },
       "ad_roi": {
         "daily_series": [
-          {
-            "date": "2026-12-04",
-            "cost": 1087.75,
-            "gmv": 3528.26,
-            "roi": 3.24,
-            "orders": 24,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
           {
             "date": "2026-12-05",
             "cost": 1287.67,
@@ -2461,51 +3352,185 @@
             "ctr": 0
           }
         ],
-        "total_cost": 15245.36,
-        "total_gmv": 49890.2,
+        "total_cost": 14157.61,
+        "total_gmv": 46361.94,
         "blended_roi": 3.27,
-        "total_orders": 412,
+        "total_orders": 388,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 15245.36,
-            "gmv": 49890.2,
+            "cost": 14157.61,
+            "gmv": 46361.94,
             "roi": 3.27,
-            "orders": 412
+            "orders": 388
           }
         ],
-        "active_days": 12
+        "active_days": 11
       },
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 6,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 2,
+          "total": 18
+        }
+      },
+      "avg_margin": 5.8,
       "ship_status": {
-        "pay_orders": 410,
+        "pay_orders": 361,
         "ship_orders": 348,
-        "unshipped_orders": 62,
-        "pay": 7189.51,
-        "ship": 6875.8
+        "unshipped_orders": 13,
+        "pay": 5710.32,
+        "ship": 6115.22
       }
     },
     {
-      "name": "未归入产品分表",
-      "platforms": [],
-      "profit_daily": {},
-      "latest_profit": {},
+      "name": "木纹贴纸",
+      "platforms": [
+        "天猫"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 0.0,
+            "ship": 15.27,
+            "margin": -67.2,
+            "profit_amt": -10.26
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 0.0,
+          "ship": 15.27,
+          "margin": -67.2,
+          "profit_amt": -10.26,
+          "profit_pct": -0.7
+        }
+      },
       "ad_roi": null,
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 28,
+          "total": 28
+        }
+      },
+      "avg_margin": -67.2,
+      "ship_status": null
+    },
+    {
+      "name": "油烟贴",
+      "platforms": [
+        "天猫",
+        "拼多多"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 1518.88,
+            "ship": 1297.24,
+            "margin": -13.3,
+            "profit_amt": -172.43
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 0.0,
+            "ship": 14.99,
+            "margin": 22.2,
+            "profit_amt": 3.33
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 1518.88,
+          "ship": 1297.24,
+          "margin": -13.3,
+          "profit_amt": -172.43,
+          "profit_pct": -12.2
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 0.0,
+          "ship": 14.99,
+          "margin": 22.2,
+          "profit_amt": 3.33,
+          "profit_pct": -0.8
+        }
+      },
+      "ad_roi": null,
+      "trend_daily": {},
+      "trend_summary": {},
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 10,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 18,
+          "total": 18
+        }
+      },
+      "avg_margin": 4.4,
       "ship_status": {
-        "pay_orders": 44,
-        "ship_orders": 30,
-        "unshipped_orders": 14,
-        "pay": 977.46,
-        "ship": 1125.19
+        "pay_orders": 46,
+        "ship_orders": 31,
+        "unshipped_orders": 15,
+        "pay": 1518.88,
+        "ship": 1312.23
       }
     },
     {
@@ -2517,16 +3542,6 @@
       "latest_profit": {},
       "ad_roi": {
         "daily_series": [
-          {
-            "date": "2026-12-04",
-            "cost": 105.0,
-            "gmv": 351.44,
-            "roi": 3.35,
-            "orders": 0,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
           {
             "date": "2026-12-05",
             "cost": 93.81,
@@ -2638,20 +3653,20 @@
             "ctr": 0
           }
         ],
-        "total_cost": 1231.07,
-        "total_gmv": 3236.12,
-        "blended_roi": 2.63,
+        "total_cost": 1126.07,
+        "total_gmv": 2884.68,
+        "blended_roi": 2.56,
         "total_orders": 4,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 1231.07,
-            "gmv": 3236.12,
-            "roi": 2.63,
+            "cost": 1126.07,
+            "gmv": 2884.68,
+            "roi": 2.56,
             "orders": 4
           }
         ],
-        "active_days": 12
+        "active_days": 11
       },
       "trend_daily": {},
       "trend_summary": {},
@@ -3039,22 +4054,49 @@
     {
       "name": "点断撕防油贴(静电款)",
       "platforms": [
+        "天猫",
         "拼多多"
       ],
-      "profit_daily": {},
-      "latest_profit": {},
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 265.66,
+            "ship": 253.52,
+            "margin": 27.0,
+            "profit_amt": 68.38
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 1723.7,
+            "ship": 1659.47,
+            "margin": 7.4,
+            "profit_amt": 122.26
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 265.66,
+          "ship": 253.52,
+          "margin": 27.0,
+          "profit_amt": 68.38,
+          "profit_pct": 4.8
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 1723.7,
+          "ship": 1659.47,
+          "margin": 7.4,
+          "profit_amt": 122.26,
+          "profit_pct": -29.0
+        }
+      },
       "ad_roi": {
         "daily_series": [
-          {
-            "date": "2026-12-04",
-            "cost": 415.27,
-            "gmv": 1086.44,
-            "roi": 2.62,
-            "orders": 2,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
           {
             "date": "2026-12-05",
             "cost": 473.58,
@@ -3166,32 +4208,109 @@
             "ctr": 0
           }
         ],
-        "total_cost": 6213.64,
-        "total_gmv": 16023.0,
+        "total_cost": 5798.37,
+        "total_gmv": 14936.56,
         "blended_roi": 2.58,
-        "total_orders": 21,
+        "total_orders": 19,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 6213.64,
-            "gmv": 16023.0,
+            "cost": 5798.37,
+            "gmv": 14936.56,
             "roi": 2.58,
-            "orders": 21
+            "orders": 19
           }
         ],
-        "active_days": 12
+        "active_days": 11
       },
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 21,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 4,
+          "total": 18
+        }
+      },
+      "avg_margin": 17.2,
       "ship_status": {
-        "pay_orders": 124,
-        "ship_orders": 118,
-        "unshipped_orders": 6,
-        "pay": 1996.56,
-        "ship": 1988.56
+        "pay_orders": 125,
+        "ship_orders": 112,
+        "unshipped_orders": 13,
+        "pay": 1989.36,
+        "ship": 1912.99
+      }
+    },
+    {
+      "name": "电梯门贴纸",
+      "platforms": [
+        "天猫"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 1538.87,
+            "ship": 1383.95,
+            "margin": 10.3,
+            "profit_amt": 142.51
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 1538.87,
+          "ship": 1383.95,
+          "margin": 10.3,
+          "profit_amt": 142.51,
+          "profit_pct": 10.1
+        }
+      },
+      "ad_roi": null,
+      "trend_daily": {},
+      "trend_summary": {},
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 9,
+          "total": 28
+        }
+      },
+      "avg_margin": 10.3,
+      "ship_status": {
+        "pay_orders": 29,
+        "ship_orders": 20,
+        "unshipped_orders": 9,
+        "pay": 1538.87,
+        "ship": 1383.95
       }
     },
     {
@@ -3531,24 +4650,169 @@
       "ship_status": null
     },
     {
-      "name": "透明款(弱粘OPP)",
+      "name": "节庆窗贴",
       "platforms": [
+        "天猫",
         "拼多多"
       ],
-      "profit_daily": {},
-      "latest_profit": {},
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 695.12,
+            "ship": 356.26,
+            "margin": -62.1,
+            "profit_amt": -221.16
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 83.62,
+            "ship": 47.86,
+            "margin": -0.5,
+            "profit_amt": -0.22
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 695.12,
+          "ship": 356.26,
+          "margin": -62.1,
+          "profit_amt": -221.16,
+          "profit_pct": -15.6
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 83.62,
+          "ship": 47.86,
+          "margin": -0.5,
+          "profit_amt": -0.22,
+          "profit_pct": 0.1
+        }
+      },
+      "ad_roi": null,
+      "trend_daily": {},
+      "trend_summary": {},
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 16,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 13,
+          "total": 18
+        }
+      },
+      "avg_margin": -31.3,
+      "ship_status": {
+        "pay_orders": 23,
+        "ship_orders": 12,
+        "unshipped_orders": 11,
+        "pay": 778.74,
+        "ship": 404.12
+      }
+    },
+    {
+      "name": "身高贴",
+      "platforms": [
+        "天猫"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 1859.12,
+            "ship": 1824.95,
+            "margin": 18.2,
+            "profit_amt": 331.51
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 1859.12,
+          "ship": 1824.95,
+          "margin": 18.2,
+          "profit_amt": 331.51,
+          "profit_pct": 23.4
+        }
+      },
+      "ad_roi": null,
+      "trend_daily": {},
+      "trend_summary": {},
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 8,
+          "total": 28
+        }
+      },
+      "avg_margin": 18.2,
+      "ship_status": {
+        "pay_orders": 103,
+        "ship_orders": 90,
+        "unshipped_orders": 13,
+        "pay": 1859.12,
+        "ship": 1824.95
+      }
+    },
+    {
+      "name": "透明款(弱粘OPP)",
+      "platforms": [
+        "天猫",
+        "拼多多"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 5851.27,
+            "ship": 5374.06,
+            "margin": -0.5,
+            "profit_amt": -27.5
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 5851.27,
+          "ship": 5374.06,
+          "margin": -0.5,
+          "profit_amt": -27.5,
+          "profit_pct": -1.9
+        }
+      },
       "ad_roi": {
         "daily_series": [
-          {
-            "date": "2026-12-04",
-            "cost": 9.47,
-            "gmv": 23.8,
-            "roi": 2.51,
-            "orders": 0,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
           {
             "date": "2026-12-06",
             "cost": 37.89,
@@ -3630,33 +4894,93 @@
             "ctr": 0
           }
         ],
-        "total_cost": 194.65,
-        "total_gmv": 689.8,
-        "blended_roi": 3.54,
+        "total_cost": 185.18,
+        "total_gmv": 666.0,
+        "blended_roi": 3.6,
         "total_orders": 1,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 194.65,
-            "gmv": 689.8,
-            "roi": 3.54,
+            "cost": 185.18,
+            "gmv": 666.0,
+            "roi": 3.6,
             "orders": 1
           }
         ],
-        "active_days": 9
+        "active_days": 8
       },
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 3,
+          "total": 28
+        }
+      },
+      "avg_margin": -0.5,
       "ship_status": {
-        "pay_orders": 196,
-        "ship_orders": 183,
-        "unshipped_orders": 13,
-        "pay": 5523.26,
-        "ship": 5504.53
+        "pay_orders": 222,
+        "ship_orders": 201,
+        "unshipped_orders": 21,
+        "pay": 5838.0,
+        "ship": 5233.66
       }
+    },
+    {
+      "name": "隔热膜",
+      "platforms": [
+        "天猫"
+      ],
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 35.72,
+            "ship": 35.72,
+            "margin": 49.3,
+            "profit_amt": 17.62
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 35.72,
+          "ship": 35.72,
+          "margin": 49.3,
+          "profit_amt": 17.62,
+          "profit_pct": 1.2
+        }
+      },
+      "ad_roi": null,
+      "trend_daily": {},
+      "trend_summary": {},
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 24,
+          "total": 28
+        }
+      },
+      "avg_margin": 49.3,
+      "ship_status": null
     },
     {
       "name": "静电印刷绿板lsq1.5211.25",
@@ -3745,22 +5069,32 @@
     {
       "name": "静电撕拉白板",
       "platforms": [
+        "天猫",
         "拼多多"
       ],
-      "profit_daily": {},
-      "latest_profit": {},
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 0.0,
+            "ship": 47.55,
+            "margin": 68.2,
+            "profit_amt": 32.43
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 0.0,
+          "ship": 47.55,
+          "margin": 68.2,
+          "profit_amt": 32.43,
+          "profit_pct": 2.3
+        }
+      },
       "ad_roi": {
         "daily_series": [
-          {
-            "date": "2026-12-04",
-            "cost": 5.77,
-            "gmv": 11.69,
-            "roi": 2.03,
-            "orders": 0,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
           {
             "date": "2026-12-05",
             "cost": 5.77,
@@ -3802,26 +5136,39 @@
             "ctr": 0
           }
         ],
-        "total_cost": 34.29,
-        "total_gmv": 88.31,
-        "blended_roi": 2.58,
+        "total_cost": 28.52,
+        "total_gmv": 76.62,
+        "blended_roi": 2.69,
         "total_orders": 0,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 34.29,
-            "gmv": 88.31,
-            "roi": 2.58,
+            "cost": 28.52,
+            "gmv": 76.62,
+            "roi": 2.69,
             "orders": 0
           }
         ],
-        "active_days": 5
+        "active_days": 4
       },
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 27,
+          "total": 28
+        }
+      },
+      "avg_margin": 68.2,
       "ship_status": null
     },
     {
@@ -3911,22 +5258,49 @@
     {
       "name": "静电肤感",
       "platforms": [
+        "天猫",
         "拼多多"
       ],
-      "profit_daily": {},
-      "latest_profit": {},
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 1399.32,
+            "ship": 1546.74,
+            "margin": 6.8,
+            "profit_amt": 104.47
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 2141.82,
+            "ship": 1904.76,
+            "margin": -0.6,
+            "profit_amt": -11.5
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 1399.32,
+          "ship": 1546.74,
+          "margin": 6.8,
+          "profit_amt": 104.47,
+          "profit_pct": 7.4
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 2141.82,
+          "ship": 1904.76,
+          "margin": -0.6,
+          "profit_amt": -11.5,
+          "profit_pct": 2.7
+        }
+      },
       "ad_roi": {
         "daily_series": [
-          {
-            "date": "2026-12-04",
-            "cost": 538.93,
-            "gmv": 2364.61,
-            "roi": 4.39,
-            "orders": 12,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
           {
             "date": "2026-12-05",
             "cost": 518.74,
@@ -4038,32 +5412,56 @@
             "ctr": 0
           }
         ],
-        "total_cost": 6942.8,
-        "total_gmv": 30254.71,
+        "total_cost": 6403.87,
+        "total_gmv": 27890.1,
         "blended_roi": 4.36,
-        "total_orders": 139,
+        "total_orders": 127,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 6942.8,
-            "gmv": 30254.71,
+            "cost": 6403.87,
+            "gmv": 27890.1,
             "roi": 4.36,
-            "orders": 139
+            "orders": 127
           }
         ],
-        "active_days": 12
+        "active_days": 11
       },
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 11,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 3,
+          "total": 18
+        }
+      },
+      "avg_margin": 3.1,
       "ship_status": {
-        "pay_orders": 191,
-        "ship_orders": 185,
-        "unshipped_orders": 6,
-        "pay": 4221.89,
-        "ship": 4688.39
+        "pay_orders": 179,
+        "ship_orders": 149,
+        "unshipped_orders": 30,
+        "pay": 3541.14,
+        "ship": 3451.5
       }
     },
     {
@@ -4279,22 +5677,49 @@
     {
       "name": "静电黑板贴",
       "platforms": [
+        "天猫",
         "拼多多"
       ],
-      "profit_daily": {},
-      "latest_profit": {},
+      "profit_daily": {
+        "天猫": [
+          {
+            "date": "2026-12-17",
+            "pay": 41.34,
+            "ship": 52.42,
+            "margin": 16.9,
+            "profit_amt": 8.84
+          }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-17",
+            "pay": 9665.03,
+            "ship": 9880.76,
+            "margin": -6.0,
+            "profit_amt": -596.48
+          }
+        ]
+      },
+      "latest_profit": {
+        "天猫": {
+          "date": "2026-12-17",
+          "pay": 41.34,
+          "ship": 52.42,
+          "margin": 16.9,
+          "profit_amt": 8.84,
+          "profit_pct": 0.6
+        },
+        "拼多多": {
+          "date": "2026-12-17",
+          "pay": 9665.03,
+          "ship": 9880.76,
+          "margin": -6.0,
+          "profit_amt": -596.48,
+          "profit_pct": 141.4
+        }
+      },
       "ad_roi": {
         "daily_series": [
-          {
-            "date": "2026-12-04",
-            "cost": 2626.19,
-            "gmv": 11277.78,
-            "roi": 4.29,
-            "orders": 894,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
           {
             "date": "2026-12-05",
             "cost": 2773.99,
@@ -4406,32 +5831,56 @@
             "ctr": 0
           }
         ],
-        "total_cost": 32351.69,
-        "total_gmv": 134824.87,
-        "blended_roi": 4.17,
-        "total_orders": 12457,
+        "total_cost": 29725.5,
+        "total_gmv": 123547.09,
+        "blended_roi": 4.16,
+        "total_orders": 11563,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 32351.69,
-            "gmv": 134824.87,
-            "roi": 4.17,
-            "orders": 12457
+            "cost": 29725.5,
+            "gmv": 123547.09,
+            "roi": 4.16,
+            "orders": 11563
           }
         ],
-        "active_days": 12
+        "active_days": 11
       },
       "trend_daily": {},
       "trend_summary": {},
-      "wow": {},
-      "ranking": {},
-      "avg_margin": null,
+      "wow": {
+        "天猫": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
+          "volatility": null,
+          "data_points": 1,
+          "date_range": "2026-12-17 ~ 2026-12-17"
+        }
+      },
+      "ranking": {
+        "天猫": {
+          "rank": 23,
+          "total": 28
+        },
+        "拼多多": {
+          "rank": 1,
+          "total": 18
+        }
+      },
+      "avg_margin": 5.4,
       "ship_status": {
-        "pay_orders": 941,
-        "ship_orders": 868,
-        "unshipped_orders": 73,
-        "pay": 10335.18,
-        "ship": 10463.41
+        "pay_orders": 910,
+        "ship_orders": 840,
+        "unshipped_orders": 70,
+        "pay": 9706.37,
+        "ship": 9933.18
       }
     },
     {
@@ -4736,14 +6185,15 @@
     "TM004，定价1，R：1.68": "TM004，定价1，R：1.68",
     "czn营销定价3R：2.11日3.25(1.79)": "czn营销定价3R：2.11日3.25(1.79)",
     "czn营销定价3R：2.11日3.25": "czn营销定价3R：2.11日3.25(1.79)",
+    "pvc窗贴": "pvc窗贴",
     "【改白板无营销比价精品馆,R:2.7612.25后1.78": "【改白板无营销比价精品馆,R:2.7612.25后1.78",
     "【有自然单才赚钱，还需要继续拖价-精拓】提投产白板czn小矮人3.7(4.47)7.08": "【有自然单才赚钱，还需要继续拖价-精拓】提投产白板czn小矮人3.7(4.47)7.08",
     "【有自然单才赚钱，还需要继续拖价-精拓】提投产白板czn小矮人3.7": "【有自然单才赚钱，还需要继续拖价-精拓】提投产白板czn小矮人3.7(4.47)7.08",
     "【跑微付费，测试周期1周】猫抓贴czn2.88(3.51)8.13": "【跑微付费，测试周期1周】猫抓贴czn2.88(3.51)8.13",
     "【跑微付费，测试周期1周】猫抓贴czn2.88": "【跑微付费，测试周期1周】猫抓贴czn2.88(3.51)8.13",
     "仿瓷砖贴": "仿瓷砖贴",
+    "吸附地毯": "吸附地毯",
     "吸附异形猫抓贴": "吸附异形猫抓贴",
-    "吸附异形猫抓贴/异形猫抓贴": "吸附异形猫抓贴/异形猫抓贴",
     "吸附猫抓贴lsq1.439.25": "吸附猫抓贴lsq1.439.25",
     "吸附猫抓贴lsq1.8411.17": "吸附猫抓贴lsq1.8411.17",
     "吸附猫抓贴myy2.54(3.30)10.17": "吸附猫抓贴myy2.54(3.30)10.17",
@@ -4770,15 +6220,19 @@
     "异形猫抓贴lsq1.789.08": "异形猫抓贴lsq1.789.08",
     "弱粘czn自拟1.37(预估保本1.66)6.12": "弱粘czn自拟1.37(预估保本1.66)6.12",
     "弱粘czn自拟1.37": "弱粘czn自拟1.37(预估保本1.66)6.12",
+    "待分配": "待分配",
     "打印地毯": "打印地毯",
     "打印点断撕单张lsq1.5412.03": "打印点断撕单张lsq1.5412.03",
+    "打印玻璃贴纸": "打印玻璃贴纸",
     "招财猫czn2.63(3.28)7.30": "招财猫czn2.63(3.28)7.30",
     "招财猫czn2.63": "招财猫czn2.63(3.28)7.30",
     "改白板czn21410.12": "改白板czn21410.12",
+    "新年小窗花": "新年小窗花",
     "新年窗贴lsq1.5711.20": "新年窗贴lsq1.5711.20",
     "新年静电膜": "新年静电膜",
     "无胶白板贴": "无胶白板贴",
-    "未归入产品分表": "未归入产品分表",
+    "木纹贴纸": "木纹贴纸",
+    "油烟贴": "油烟贴",
     "滴塑贴": "滴塑贴",
     "滴塑贴lsq1.9611.25": "滴塑贴lsq1.9611.25",
     "点断撕czn比价爱家纺1.484.03": "点断撕czn比价爱家纺1.484.03",
@@ -4793,6 +6247,7 @@
     "点断撕防油贴(打印款)": "点断撕防油贴(打印款)",
     "点断撕防油贴": "点断撕防油贴(静电款)",
     "点断撕防油贴(静电款)": "点断撕防油贴(静电款)",
+    "电梯门贴纸": "电梯门贴纸",
     "白板czn比价爱家纺2.32(预估保本2.81)5.10": "白板czn比价爱家纺2.32(预估保本2.81)5.10",
     "白板czn比价爱家纺2.32": "白板czn比价爱家纺2.32(预估保本2.81)5.10",
     "白板czn比价爱家纺2.88(预估保本3.45)6.17": "白板czn比价爱家纺2.88(预估保本3.45)6.17",
@@ -4804,8 +6259,11 @@
     "肤感lsq对标七色岛2.017.28": "肤感lsq对标七色岛2.017.28",
     "肤感lsq自拟2.177.31": "肤感lsq自拟2.177.31",
     "肤感无营销余比价圣古税后1.9": "肤感无营销余比价圣古税后1.9",
+    "节庆窗贴": "节庆窗贴",
+    "身高贴": "身高贴",
     "透明款(弱粘OPP)": "透明款(弱粘OPP)",
     "透明款": "透明款(弱粘OPP)",
+    "隔热膜": "隔热膜",
     "静电印刷绿板lsq1.5211.25": "静电印刷绿板lsq1.5211.25",
     "静电印刷绿板贴lsq1.4312.05": "静电印刷绿板贴lsq1.4312.05",
     "静电撕拉白板": "静电撕拉白板",

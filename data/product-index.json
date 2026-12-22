@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:32:51",
+  "updated": "2026-12-22T13:20:10",
   "total": 36,
   "products": [
     {
@@ -42,7 +42,7 @@
       },
       "ranking": {
         "天猫": {
-          "rank": 30,
+          "rank": 28,
           "total": 32
         }
       },
@@ -57,6 +57,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 120.04,
+            "ship": 203.84,
+            "margin": -97.9,
+            "profit_amt": -199.5
+          },
           {
             "date": "2026-12-19",
             "pay": 426.76,
@@ -80,6 +87,13 @@
           }
         ],
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 0.0,
+            "ship": 12.8,
+            "margin": 30.6,
+            "profit_amt": 3.92
+          },
           {
             "date": "2026-12-19",
             "pay": 25.6,
@@ -105,20 +119,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 426.76,
-          "ship": 749.3,
-          "margin": 27.3,
-          "profit_amt": 204.63,
-          "profit_pct": 8.4
+          "date": "2026-12-21",
+          "pay": 120.04,
+          "ship": 203.84,
+          "margin": -97.9,
+          "profit_amt": -199.5,
+          "profit_pct": -3.0
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 25.6,
-          "ship": 38.4,
-          "margin": 21.8,
-          "profit_amt": 8.37,
-          "profit_pct": -13.2
+          "date": "2026-12-21",
+          "pay": 0.0,
+          "ship": 12.8,
+          "margin": 30.6,
+          "profit_amt": 3.92,
+          "profit_pct": 0.9
         }
       },
       "ad_roi": null,
@@ -136,6 +150,10 @@
             {
               "date": "2026-12-19",
               "pay": 25.6
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 0.0
             }
           ],
           "type": "stable",
@@ -154,6 +172,10 @@
             {
               "date": "2026-12-19",
               "pay": 426.76
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 120.04
             }
           ],
           "type": "stable",
@@ -174,38 +196,46 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 8.75,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 2.38,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": null,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 2.72,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 18,
+          "rank": 22,
           "total": 32
         },
         "拼多多": {
-          "rank": 16,
-          "total": 20
+          "rank": 21,
+          "total": 21
         }
       },
-      "avg_margin": -28.0,
+      "avg_margin": -29.6,
       "ship_status": null
     },
     {
       "name": "pvc窗贴",
       "platforms": [
-        "天猫"
+        "天猫",
+        "拼多多"
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 7.74,
+            "ship": 7.74,
+            "margin": -167.1,
+            "profit_amt": -12.93
+          },
           {
             "date": "2026-12-19",
             "pay": 50.24,
@@ -227,15 +257,32 @@
             "margin": null,
             "profit_amt": 0.0
           }
+        ],
+        "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 21.96,
+            "ship": 0.0,
+            "margin": null,
+            "profit_amt": 0.0
+          }
         ]
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 50.24,
-          "ship": 50.59,
-          "margin": 0.1,
-          "profit_amt": 0.05,
+          "date": "2026-12-21",
+          "pay": 7.74,
+          "ship": 7.74,
+          "margin": -167.1,
+          "profit_amt": -12.93,
+          "profit_pct": -0.2
+        },
+        "拼多多": {
+          "date": "2026-12-21",
+          "pay": 21.96,
+          "ship": 0.0,
+          "margin": null,
+          "profit_amt": 0.0,
           "profit_pct": 0.0
         }
       },
@@ -254,6 +301,10 @@
             {
               "date": "2026-12-19",
               "pay": 50.24
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 7.74
             }
           ],
           "type": "stable",
@@ -270,18 +321,29 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
+          "volatility": 1.28,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
+        },
+        "拼多多": {
+          "pay_wow": null,
+          "profit_wow": null,
           "volatility": null,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "data_points": 1,
+          "date_range": "2026-12-21 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 27,
+          "rank": 31,
           "total": 32
+        },
+        "拼多多": {
+          "rank": 18,
+          "total": 21
         }
       },
-      "avg_margin": -5.9,
+      "avg_margin": -59.6,
       "ship_status": null
     },
     {
@@ -292,6 +354,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 3276.39,
+            "ship": 2965.33,
+            "margin": -29.9,
+            "profit_amt": -887.47
+          },
           {
             "date": "2026-12-19",
             "pay": 1494.57,
@@ -340,12 +409,12 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 1494.57,
-          "ship": 3139.27,
-          "margin": 28.8,
-          "profit_amt": 905.44,
-          "profit_pct": 37.4
+          "date": "2026-12-21",
+          "pay": 3276.39,
+          "ship": 2965.33,
+          "margin": -29.9,
+          "profit_amt": -887.47,
+          "profit_pct": -13.3
         },
         "拼多多": {
           "date": "2026-12-19",
@@ -506,6 +575,10 @@
             {
               "date": "2026-12-19",
               "pay": 1494.57
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 3276.39
             }
           ],
           "type": "stable",
@@ -526,9 +599,9 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 1.17,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 1.13,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
@@ -540,15 +613,15 @@
       },
       "ranking": {
         "天猫": {
-          "rank": 10,
+          "rank": 5,
           "total": 32
         },
         "拼多多": {
-          "rank": 14,
-          "total": 20
+          "rank": 12,
+          "total": 21
         }
       },
-      "avg_margin": -17.9,
+      "avg_margin": -19.9,
       "ship_status": null
     },
     {
@@ -559,6 +632,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 1103.7,
+            "ship": 385.87,
+            "margin": -16.6,
+            "profit_amt": -64.24
+          },
           {
             "date": "2026-12-19",
             "pay": 545.78,
@@ -582,6 +662,13 @@
           }
         ],
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 107.25,
+            "ship": 107.25,
+            "margin": 55.5,
+            "profit_amt": 59.47
+          },
           {
             "date": "2026-12-19",
             "pay": 0.0,
@@ -607,20 +694,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 545.78,
-          "ship": 17.07,
-          "margin": -1448.8,
-          "profit_amt": -247.31,
-          "profit_pct": -10.2
+          "date": "2026-12-21",
+          "pay": 1103.7,
+          "ship": 385.87,
+          "margin": -16.6,
+          "profit_amt": -64.24,
+          "profit_pct": -1.0
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 0.0,
-          "ship": 75.0,
-          "margin": 58.1,
-          "profit_amt": 43.56,
-          "profit_pct": -68.5
+          "date": "2026-12-21",
+          "pay": 107.25,
+          "ship": 107.25,
+          "margin": 55.5,
+          "profit_amt": 59.47,
+          "profit_pct": 13.1
         }
       },
       "ad_roi": null,
@@ -638,6 +725,10 @@
             {
               "date": "2026-12-19",
               "pay": 0.0
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 107.25
             }
           ],
           "type": "stable",
@@ -656,6 +747,10 @@
             {
               "date": "2026-12-19",
               "pay": 545.78
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 1103.7
             }
           ],
           "type": "stable",
@@ -676,29 +771,29 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 1.49,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 1.79,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.09,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.08,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 15,
+          "rank": 13,
           "total": 32
         },
         "拼多多": {
-          "rank": 19,
-          "total": 20
+          "rank": 14,
+          "total": 21
         }
       },
-      "avg_margin": -205.8,
+      "avg_margin": -149.5,
       "ship_status": null
     },
     {
@@ -709,6 +804,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 499.19,
+            "ship": 582.44,
+            "margin": 32.2,
+            "profit_amt": 187.39
+          },
           {
             "date": "2026-12-19",
             "pay": 242.12,
@@ -732,6 +834,13 @@
           }
         ],
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 709.63,
+            "ship": 855.14,
+            "margin": 19.5,
+            "profit_amt": 166.76
+          },
           {
             "date": "2026-12-19",
             "pay": 594.96,
@@ -757,20 +866,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 242.12,
-          "ship": 369.97,
-          "margin": 27.5,
-          "profit_amt": 101.66,
-          "profit_pct": 4.2
+          "date": "2026-12-21",
+          "pay": 499.19,
+          "ship": 582.44,
+          "margin": 32.2,
+          "profit_amt": 187.39,
+          "profit_pct": 2.8
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 594.96,
-          "ship": 621.88,
-          "margin": 8.5,
-          "profit_amt": 52.69,
-          "profit_pct": -82.9
+          "date": "2026-12-21",
+          "pay": 709.63,
+          "ship": 855.14,
+          "margin": 19.5,
+          "profit_amt": 166.76,
+          "profit_pct": 36.8
         }
       },
       "ad_roi": {
@@ -925,6 +1034,10 @@
             {
               "date": "2026-12-19",
               "pay": 594.96
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 709.63
             }
           ],
           "type": "stable",
@@ -943,6 +1056,10 @@
             {
               "date": "2026-12-19",
               "pay": 242.12
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 499.19
             }
           ],
           "type": "stable",
@@ -963,29 +1080,29 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.94,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.74,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.24,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.36,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 21,
+          "rank": 17,
           "total": 32
         },
         "拼多多": {
-          "rank": 7,
-          "total": 20
+          "rank": 6,
+          "total": 21
         }
       },
-      "avg_margin": 12.3,
+      "avg_margin": 15.7,
       "ship_status": null
     },
     {
@@ -996,6 +1113,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 10161.97,
+            "ship": 10850.99,
+            "margin": 9.1,
+            "profit_amt": 985.3
+          },
           {
             "date": "2026-12-19",
             "pay": 8738.61,
@@ -1019,6 +1143,13 @@
           }
         ],
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 229.58,
+            "ship": 515.27,
+            "margin": 43.0,
+            "profit_amt": 221.81
+          },
           {
             "date": "2026-12-19",
             "pay": 529.71,
@@ -1044,20 +1175,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 8738.61,
-          "ship": 8150.19,
-          "margin": -10.2,
-          "profit_amt": -830.85,
-          "profit_pct": -34.3
+          "date": "2026-12-21",
+          "pay": 10161.97,
+          "ship": 10850.99,
+          "margin": 9.1,
+          "profit_amt": 985.3,
+          "profit_pct": 14.8
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 529.71,
-          "ship": 424.7,
-          "margin": 38.3,
-          "profit_amt": 162.86,
-          "profit_pct": -256.1
+          "date": "2026-12-21",
+          "pay": 229.58,
+          "ship": 515.27,
+          "margin": 43.0,
+          "profit_amt": 221.81,
+          "profit_pct": 49.0
         }
       },
       "ad_roi": {
@@ -1212,6 +1343,10 @@
             {
               "date": "2026-12-19",
               "pay": 529.71
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 229.58
             }
           ],
           "type": "stable",
@@ -1230,6 +1365,10 @@
             {
               "date": "2026-12-19",
               "pay": 8738.61
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 10161.97
             }
           ],
           "type": "stable",
@@ -1250,35 +1389,35 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 1.13,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 6.33,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.18,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.16,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 1,
+          "rank": 2,
           "total": 32
         },
         "拼多多": {
-          "rank": 8,
-          "total": 20
+          "rank": 10,
+          "total": 21
         }
       },
-      "avg_margin": 19.9,
+      "avg_margin": 21.5,
       "ship_status": {
-        "pay_orders": 462,
-        "ship_orders": 379,
-        "unshipped_orders": 83,
-        "pay": 9268.32,
-        "ship": 8574.89
+        "pay_orders": 505,
+        "ship_orders": 494,
+        "unshipped_orders": 11,
+        "pay": 10391.55,
+        "ship": 11366.26
       }
     },
     {
@@ -1289,6 +1428,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 11945.12,
+            "ship": 10340.56,
+            "margin": 17.0,
+            "profit_amt": 1758.93
+          },
           {
             "date": "2026-12-19",
             "pay": 8361.12,
@@ -1312,6 +1458,13 @@
           }
         ],
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 389.74,
+            "ship": 506.76,
+            "margin": 8.0,
+            "profit_amt": 40.71
+          },
           {
             "date": "2026-12-19",
             "pay": 200.21,
@@ -1337,20 +1490,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 8361.12,
-          "ship": 7211.69,
-          "margin": 7.0,
-          "profit_amt": 503.53,
-          "profit_pct": 20.8
+          "date": "2026-12-21",
+          "pay": 11945.12,
+          "ship": 10340.56,
+          "margin": 17.0,
+          "profit_amt": 1758.93,
+          "profit_pct": 26.3
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 200.21,
-          "ship": 254.66,
-          "margin": 16.7,
-          "profit_amt": 42.49,
-          "profit_pct": -66.8
+          "date": "2026-12-21",
+          "pay": 389.74,
+          "ship": 506.76,
+          "margin": 8.0,
+          "profit_amt": 40.71,
+          "profit_pct": 9.0
         }
       },
       "ad_roi": {
@@ -1505,6 +1658,10 @@
             {
               "date": "2026-12-19",
               "pay": 200.21
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 389.74
             }
           ],
           "type": "stable",
@@ -1523,6 +1680,10 @@
             {
               "date": "2026-12-19",
               "pay": 8361.12
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 11945.12
             }
           ],
           "type": "stable",
@@ -1543,35 +1704,35 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.23,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.36,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 13.12,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 5.68,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 2,
+          "rank": 1,
           "total": 32
         },
         "拼多多": {
-          "rank": 10,
-          "total": 20
+          "rank": 8,
+          "total": 21
         }
       },
-      "avg_margin": 5.2,
+      "avg_margin": 7.0,
       "ship_status": {
-        "pay_orders": 208,
-        "ship_orders": 176,
-        "unshipped_orders": 32,
-        "pay": 8561.33,
-        "ship": 7466.35
+        "pay_orders": 287,
+        "ship_orders": 253,
+        "unshipped_orders": 34,
+        "pay": 12334.86,
+        "ship": 10847.32
       }
     },
     {
@@ -1582,6 +1743,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 186.68,
+            "ship": 248.18,
+            "margin": 19.5,
+            "profit_amt": 48.49
+          },
           {
             "date": "2026-12-19",
             "pay": 494.78,
@@ -1605,6 +1773,13 @@
           }
         ],
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 30.64,
+            "ship": 0.02,
+            "margin": -308587.0,
+            "profit_amt": -61.72
+          },
           {
             "date": "2026-12-19",
             "pay": 427.81,
@@ -1630,20 +1805,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 494.78,
-          "ship": 424.35,
-          "margin": 39.1,
-          "profit_amt": 165.83,
-          "profit_pct": 6.8
+          "date": "2026-12-21",
+          "pay": 186.68,
+          "ship": 248.18,
+          "margin": 19.5,
+          "profit_amt": 48.49,
+          "profit_pct": 0.7
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 427.81,
-          "ship": 299.74,
-          "margin": -11.6,
-          "profit_amt": -34.76,
-          "profit_pct": 54.7
+          "date": "2026-12-21",
+          "pay": 30.64,
+          "ship": 0.02,
+          "margin": -308587.0,
+          "profit_amt": -61.72,
+          "profit_pct": -13.6
         }
       },
       "ad_roi": {
@@ -1788,6 +1963,10 @@
             {
               "date": "2026-12-19",
               "pay": 427.81
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 30.64
             }
           ],
           "type": "stable",
@@ -1806,6 +1985,10 @@
             {
               "date": "2026-12-19",
               "pay": 494.78
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 186.68
             }
           ],
           "type": "stable",
@@ -1826,29 +2009,29 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 7.13,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 19.35,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 48.42,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 1.73,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 16,
+          "rank": 21,
           "total": 32
         },
         "拼多多": {
-          "rank": 9,
-          "total": 20
+          "rank": 16,
+          "total": 21
         }
       },
-      "avg_margin": -5.9,
+      "avg_margin": -38575.3,
       "ship_status": null
     },
     {
@@ -1859,6 +2042,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 3529.02,
+            "ship": 2966.2,
+            "margin": 9.2,
+            "profit_amt": 272.32
+          },
           {
             "date": "2026-12-19",
             "pay": 3425.34,
@@ -1883,6 +2073,13 @@
         ],
         "拼多多": [
           {
+            "date": "2026-12-21",
+            "pay": 63.85,
+            "ship": 64.2,
+            "margin": 23.3,
+            "profit_amt": 14.94
+          },
+          {
             "date": "2026-12-18",
             "pay": 0.0,
             "ship": 26.8,
@@ -1900,20 +2097,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 3425.34,
-          "ship": 3482.52,
-          "margin": 19.0,
-          "profit_amt": 660.91,
-          "profit_pct": 27.3
+          "date": "2026-12-21",
+          "pay": 3529.02,
+          "ship": 2966.2,
+          "margin": 9.2,
+          "profit_amt": 272.32,
+          "profit_pct": 4.1
         },
         "拼多多": {
-          "date": "2026-12-18",
-          "pay": 0.0,
-          "ship": 26.8,
-          "margin": 46.0,
-          "profit_amt": 12.33,
-          "profit_pct": 1.4
+          "date": "2026-12-21",
+          "pay": 63.85,
+          "ship": 64.2,
+          "margin": 23.3,
+          "profit_amt": 14.94,
+          "profit_pct": 3.3
         }
       },
       "ad_roi": {
@@ -1945,6 +2142,24 @@
         "active_days": 1
       },
       "trend_daily": {
+        "拼多多": {
+          "daily": [
+            {
+              "date": "2026-12-17",
+              "pay": 26.8
+            },
+            {
+              "date": "2026-12-18",
+              "pay": 0.0
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 63.85
+            }
+          ],
+          "type": "stable",
+          "change_pct": 0
+        },
         "天猫": {
           "daily": [
             {
@@ -1958,6 +2173,10 @@
             {
               "date": "2026-12-19",
               "pay": 3425.34
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 3529.02
             }
           ],
           "type": "stable",
@@ -1965,6 +2184,10 @@
         }
       },
       "trend_summary": {
+        "拼多多": {
+          "type": "stable",
+          "change_pct": 0
+        },
         "天猫": {
           "type": "stable",
           "change_pct": 0
@@ -1974,16 +2197,16 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.79,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.68,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
           "volatility": null,
-          "data_points": 2,
-          "date_range": "2026-12-17 ~ 2026-12-18"
+          "data_points": 3,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
@@ -1992,12 +2215,18 @@
           "total": 32
         },
         "拼多多": {
-          "rank": 18,
-          "total": 20
+          "rank": 15,
+          "total": 21
         }
       },
-      "avg_margin": 18.3,
-      "ship_status": null
+      "avg_margin": 17.6,
+      "ship_status": {
+        "pay_orders": 108,
+        "ship_orders": 78,
+        "unshipped_orders": 30,
+        "pay": 3592.87,
+        "ship": 3030.4
+      }
     },
     {
       "name": "带胶黑板",
@@ -2007,6 +2236,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 557.34,
+            "ship": 398.51,
+            "margin": 1.7,
+            "profit_amt": 6.73
+          },
           {
             "date": "2026-12-19",
             "pay": 437.38,
@@ -2048,12 +2284,12 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 437.38,
-          "ship": 475.94,
-          "margin": 7.8,
-          "profit_amt": 37.17,
-          "profit_pct": 1.5
+          "date": "2026-12-21",
+          "pay": 557.34,
+          "ship": 398.51,
+          "margin": 1.7,
+          "profit_amt": 6.73,
+          "profit_pct": 0.1
         },
         "拼多多": {
           "date": "2026-12-18",
@@ -2079,6 +2315,10 @@
             {
               "date": "2026-12-19",
               "pay": 437.38
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 557.34
             }
           ],
           "type": "stable",
@@ -2095,9 +2335,9 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.62,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.86,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
@@ -2109,15 +2349,15 @@
       },
       "ranking": {
         "天猫": {
-          "rank": 17,
+          "rank": 16,
           "total": 32
         },
         "拼多多": {
-          "rank": 15,
-          "total": 20
+          "rank": 17,
+          "total": 21
         }
       },
-      "avg_margin": 34.3,
+      "avg_margin": 28.8,
       "ship_status": null
     },
     {
@@ -2128,6 +2368,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 433.22,
+            "ship": 728.05,
+            "margin": 28.4,
+            "profit_amt": 207.11
+          },
           {
             "date": "2026-12-19",
             "pay": 605.39,
@@ -2151,6 +2398,13 @@
           }
         ],
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 662.83,
+            "ship": 593.12,
+            "margin": -6.8,
+            "profit_amt": -40.16
+          },
           {
             "date": "2026-12-19",
             "pay": 695.75,
@@ -2176,20 +2430,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 605.39,
-          "ship": 512.42,
-          "margin": -5.6,
-          "profit_amt": -28.85,
-          "profit_pct": -1.2
+          "date": "2026-12-21",
+          "pay": 433.22,
+          "ship": 728.05,
+          "margin": 28.4,
+          "profit_amt": 207.11,
+          "profit_pct": 3.1
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 695.75,
-          "ship": 738.14,
-          "margin": 0.2,
-          "profit_amt": 1.64,
-          "profit_pct": -2.6
+          "date": "2026-12-21",
+          "pay": 662.83,
+          "ship": 593.12,
+          "margin": -6.8,
+          "profit_amt": -40.16,
+          "profit_pct": -8.9
         }
       },
       "ad_roi": {
@@ -2344,6 +2598,10 @@
             {
               "date": "2026-12-19",
               "pay": 695.75
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 662.83
             }
           ],
           "type": "stable",
@@ -2362,6 +2620,10 @@
             {
               "date": "2026-12-19",
               "pay": 605.39
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 433.22
             }
           ],
           "type": "stable",
@@ -2382,36 +2644,30 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 1.82,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 1.18,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 17.88,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 2.52,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 12,
+          "rank": 19,
           "total": 32
         },
         "拼多多": {
-          "rank": 6,
-          "total": 20
+          "rank": 7,
+          "total": 21
         }
       },
-      "avg_margin": 2.6,
-      "ship_status": {
-        "pay_orders": 103,
-        "ship_orders": 95,
-        "unshipped_orders": 8,
-        "pay": 1301.14,
-        "ship": 1250.56
-      }
+      "avg_margin": 4.7,
+      "ship_status": null
     },
     {
       "name": "异形猫抓贴",
@@ -2421,6 +2677,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 1228.36,
+            "ship": 1127.01,
+            "margin": 18.8,
+            "profit_amt": 211.69
+          },
           {
             "date": "2026-12-19",
             "pay": 1177.66,
@@ -2444,6 +2707,13 @@
           }
         ],
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 899.81,
+            "ship": 1065.26,
+            "margin": 15.3,
+            "profit_amt": 163.34
+          },
           {
             "date": "2026-12-19",
             "pay": 766.99,
@@ -2469,20 +2739,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 1177.66,
-          "ship": 912.43,
-          "margin": 12.4,
-          "profit_amt": 113.59,
-          "profit_pct": 4.7
+          "date": "2026-12-21",
+          "pay": 1228.36,
+          "ship": 1127.01,
+          "margin": 18.8,
+          "profit_amt": 211.69,
+          "profit_pct": 3.2
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 766.99,
-          "ship": 820.52,
-          "margin": 7.2,
-          "profit_amt": 58.97,
-          "profit_pct": -92.7
+          "date": "2026-12-21",
+          "pay": 899.81,
+          "ship": 1065.26,
+          "margin": 15.3,
+          "profit_amt": 163.34,
+          "profit_pct": 36.1
         }
       },
       "ad_roi": {
@@ -2637,6 +2907,10 @@
             {
               "date": "2026-12-19",
               "pay": 766.99
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 899.81
             }
           ],
           "type": "stable",
@@ -2655,6 +2929,10 @@
             {
               "date": "2026-12-19",
               "pay": 1177.66
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 1228.36
             }
           ],
           "type": "stable",
@@ -2675,16 +2953,16 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.67,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.56,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.17,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.29,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
@@ -2694,10 +2972,10 @@
         },
         "拼多多": {
           "rank": 5,
-          "total": 20
+          "total": 21
         }
       },
-      "avg_margin": 10.1,
+      "avg_margin": 11.8,
       "ship_status": null
     },
     {
@@ -2708,6 +2986,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 949.6,
+            "ship": 877.6,
+            "margin": 68.6,
+            "profit_amt": 601.8
+          },
           {
             "date": "2026-12-19",
             "pay": 217.11,
@@ -2749,12 +3034,12 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 217.11,
-          "ship": 208.4,
-          "margin": 51.9,
-          "profit_amt": 108.22,
-          "profit_pct": 4.5
+          "date": "2026-12-21",
+          "pay": 949.6,
+          "ship": 877.6,
+          "margin": 68.6,
+          "profit_amt": 601.8,
+          "profit_pct": 9.0
         },
         "拼多多": {
           "date": "2026-12-19",
@@ -2780,6 +3065,10 @@
             {
               "date": "2026-12-19",
               "pay": 217.11
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 949.6
             }
           ],
           "type": "stable",
@@ -2796,9 +3085,9 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.06,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.1,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
@@ -2810,15 +3099,15 @@
       },
       "ranking": {
         "天猫": {
-          "rank": 22,
+          "rank": 15,
           "total": 32
         },
         "拼多多": {
-          "rank": 17,
-          "total": 20
+          "rank": 20,
+          "total": 21
         }
       },
-      "avg_margin": 17.0,
+      "avg_margin": 25.6,
       "ship_status": null
     },
     {
@@ -2828,6 +3117,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 2024.41,
+            "ship": 2920.08,
+            "margin": 29.0,
+            "profit_amt": 847.52
+          },
           {
             "date": "2026-12-19",
             "pay": 554.3,
@@ -2853,12 +3149,12 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 554.3,
-          "ship": 924.62,
-          "margin": -26.5,
-          "profit_amt": -244.68,
-          "profit_pct": -10.1
+          "date": "2026-12-21",
+          "pay": 2024.41,
+          "ship": 2920.08,
+          "margin": 29.0,
+          "profit_amt": 847.52,
+          "profit_pct": 12.7
         }
       },
       "ad_roi": null,
@@ -2876,6 +3172,10 @@
             {
               "date": "2026-12-19",
               "pay": 554.3
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 2024.41
             }
           ],
           "type": "stable",
@@ -2892,25 +3192,19 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 1.26,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 4.37,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 14,
+          "rank": 8,
           "total": 32
         }
       },
-      "avg_margin": -18.4,
-      "ship_status": {
-        "pay_orders": 21,
-        "ship_orders": 10,
-        "unshipped_orders": 11,
-        "pay": 554.3,
-        "ship": 924.62
-      }
+      "avg_margin": -6.6,
+      "ship_status": null
     },
     {
       "name": "打印玻璃贴纸",
@@ -2919,6 +3213,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 1221.5,
+            "ship": 964.42,
+            "margin": 9.1,
+            "profit_amt": 88.01
+          },
           {
             "date": "2026-12-19",
             "pay": 565.04,
@@ -2944,12 +3245,12 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 565.04,
-          "ship": 381.84,
-          "margin": -3.5,
-          "profit_amt": -13.47,
-          "profit_pct": -0.6
+          "date": "2026-12-21",
+          "pay": 1221.5,
+          "ship": 964.42,
+          "margin": 9.1,
+          "profit_amt": 88.01,
+          "profit_pct": 1.3
         }
       },
       "ad_roi": null,
@@ -2967,6 +3268,10 @@
             {
               "date": "2026-12-19",
               "pay": 565.04
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 1221.5
             }
           ],
           "type": "stable",
@@ -2984,23 +3289,23 @@
           "pay_wow": null,
           "profit_wow": null,
           "volatility": 0.95,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 13,
+          "rank": 12,
           "total": 32
         }
       },
-      "avg_margin": 16.5,
+      "avg_margin": 14.7,
       "ship_status": {
-        "pay_orders": 17,
-        "ship_orders": 10,
-        "unshipped_orders": 7,
-        "pay": 565.04,
-        "ship": 381.84
+        "pay_orders": 38,
+        "ship_orders": 29,
+        "unshipped_orders": 9,
+        "pay": 1221.5,
+        "ship": 964.42
       }
     },
     {
@@ -3010,6 +3315,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 29.16,
+            "ship": 10.07,
+            "margin": -81.3,
+            "profit_amt": -8.19
+          },
           {
             "date": "2026-12-19",
             "pay": 65.71,
@@ -3035,12 +3347,12 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 65.71,
-          "ship": 51.84,
-          "margin": -8.4,
-          "profit_amt": -4.35,
-          "profit_pct": -0.2
+          "date": "2026-12-21",
+          "pay": 29.16,
+          "ship": 10.07,
+          "margin": -81.3,
+          "profit_amt": -8.19,
+          "profit_pct": -0.1
         }
       },
       "ad_roi": null,
@@ -3058,6 +3370,10 @@
             {
               "date": "2026-12-19",
               "pay": 65.71
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 29.16
             }
           ],
           "type": "stable",
@@ -3074,18 +3390,18 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 123.14,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 2.5,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 26,
+          "rank": 29,
           "total": 32
         }
       },
-      "avg_margin": 0.3,
+      "avg_margin": -20.1,
       "ship_status": null
     },
     {
@@ -3219,6 +3535,13 @@
       "profit_daily": {
         "天猫": [
           {
+            "date": "2026-12-21",
+            "pay": 2633.72,
+            "ship": 2711.32,
+            "margin": 25.4,
+            "profit_amt": 689.69
+          },
+          {
             "date": "2026-12-19",
             "pay": 1947.99,
             "ship": 2104.08,
@@ -3241,6 +3564,13 @@
           }
         ],
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 3313.82,
+            "ship": 3121.46,
+            "margin": -5.5,
+            "profit_amt": -172.32
+          },
           {
             "date": "2026-12-19",
             "pay": 3211.27,
@@ -3266,20 +3596,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 1947.99,
-          "ship": 2104.08,
-          "margin": 17.6,
-          "profit_amt": 369.89,
-          "profit_pct": 15.3
+          "date": "2026-12-21",
+          "pay": 2633.72,
+          "ship": 2711.32,
+          "margin": 25.4,
+          "profit_amt": 689.69,
+          "profit_pct": 10.3
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 3211.27,
-          "ship": 3032.19,
-          "margin": -10.3,
-          "profit_amt": -311.36,
-          "profit_pct": 489.6
+          "date": "2026-12-21",
+          "pay": 3313.82,
+          "ship": 3121.46,
+          "margin": -5.5,
+          "profit_amt": -172.32,
+          "profit_pct": -38.1
         }
       },
       "ad_roi": {
@@ -3434,6 +3764,10 @@
             {
               "date": "2026-12-19",
               "pay": 3211.27
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 3313.82
             }
           ],
           "type": "stable",
@@ -3452,6 +3786,10 @@
             {
               "date": "2026-12-19",
               "pay": 1947.99
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 2633.72
             }
           ],
           "type": "stable",
@@ -3472,35 +3810,35 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.09,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.14,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
           "volatility": 0.4,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 8,
+          "rank": 6,
           "total": 32
         },
         "拼多多": {
           "rank": 2,
-          "total": 20
+          "total": 21
         }
       },
-      "avg_margin": 5.8,
+      "avg_margin": 6.8,
       "ship_status": {
-        "pay_orders": 334,
-        "ship_orders": 309,
-        "unshipped_orders": 25,
-        "pay": 5159.26,
-        "ship": 5136.27
+        "pay_orders": 347,
+        "ship_orders": 318,
+        "unshipped_orders": 29,
+        "pay": 5947.54,
+        "ship": 5832.78
       }
     },
     {
@@ -3510,6 +3848,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 22.04,
+            "ship": 46.12,
+            "margin": 16.2,
+            "profit_amt": 7.48
+          },
           {
             "date": "2026-12-19",
             "pay": 70.0,
@@ -3535,12 +3880,12 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 70.0,
-          "ship": 37.4,
-          "margin": 14.5,
-          "profit_amt": 5.42,
-          "profit_pct": 0.2
+          "date": "2026-12-21",
+          "pay": 22.04,
+          "ship": 46.12,
+          "margin": 16.2,
+          "profit_amt": 7.48,
+          "profit_pct": 0.1
         }
       },
       "ad_roi": null,
@@ -3558,6 +3903,10 @@
             {
               "date": "2026-12-19",
               "pay": 70.0
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 22.04
             }
           ],
           "type": "stable",
@@ -3574,18 +3923,18 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 1.38,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 2.39,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 24,
+          "rank": 30,
           "total": 32
         }
       },
-      "avg_margin": -24.3,
+      "avg_margin": -14.2,
       "ship_status": null
     },
     {
@@ -3595,6 +3944,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 57.02,
+            "ship": 0.0,
+            "margin": null,
+            "profit_amt": 0.0
+          },
           {
             "date": "2026-12-19",
             "pay": 68.11,
@@ -3613,8 +3969,8 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 68.11,
+          "date": "2026-12-21",
+          "pay": 57.02,
           "ship": 0.0,
           "margin": null,
           "profit_amt": 0.0,
@@ -3622,15 +3978,39 @@
         }
       },
       "ad_roi": null,
-      "trend_daily": {},
-      "trend_summary": {},
+      "trend_daily": {
+        "天猫": {
+          "daily": [
+            {
+              "date": "2026-12-18",
+              "pay": 168.2
+            },
+            {
+              "date": "2026-12-19",
+              "pay": 68.11
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 57.02
+            }
+          ],
+          "type": "stable",
+          "change_pct": 0
+        }
+      },
+      "trend_summary": {
+        "天猫": {
+          "type": "stable",
+          "change_pct": 0
+        }
+      },
       "wow": {
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
           "volatility": null,
-          "data_points": 2,
-          "date_range": "2026-12-18 ~ 2026-12-19"
+          "data_points": 3,
+          "date_range": "2026-12-18 ~ 2026-12-21"
         }
       },
       "ranking": {
@@ -3650,6 +4030,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 1749.03,
+            "ship": 1622.12,
+            "margin": -0.4,
+            "profit_amt": -6.59
+          },
           {
             "date": "2026-12-19",
             "pay": 2093.24,
@@ -3673,6 +4060,13 @@
           }
         ],
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 14.99,
+            "ship": 0.0,
+            "margin": null,
+            "profit_amt": 0.0
+          },
           {
             "date": "2026-12-19",
             "pay": 0.0,
@@ -3698,20 +4092,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 2093.24,
-          "ship": 1358.25,
-          "margin": -28.5,
-          "profit_amt": -387.67,
-          "profit_pct": -16.0
+          "date": "2026-12-21",
+          "pay": 1749.03,
+          "ship": 1622.12,
+          "margin": -0.4,
+          "profit_amt": -6.59,
+          "profit_pct": -0.1
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 0.0,
-          "ship": 12.9,
-          "margin": 10.5,
-          "profit_amt": 1.35,
-          "profit_pct": -2.1
+          "date": "2026-12-21",
+          "pay": 14.99,
+          "ship": 0.0,
+          "margin": null,
+          "profit_amt": 0.0,
+          "profit_pct": 0.0
         }
       },
       "ad_roi": null,
@@ -3729,6 +4123,10 @@
             {
               "date": "2026-12-19",
               "pay": 0.0
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 14.99
             }
           ],
           "type": "stable",
@@ -3747,6 +4145,10 @@
             {
               "date": "2026-12-19",
               "pay": 2093.24
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 1749.03
             }
           ],
           "type": "stable",
@@ -3767,35 +4169,35 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.29,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.66,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
           "volatility": null,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 6,
+          "rank": 10,
           "total": 32
         },
         "拼多多": {
-          "rank": 20,
-          "total": 20
+          "rank": 19,
+          "total": 21
         }
       },
-      "avg_margin": -6.9,
+      "avg_margin": -5.8,
       "ship_status": {
-        "pay_orders": 48,
-        "ship_orders": 34,
-        "unshipped_orders": 14,
-        "pay": 2093.24,
-        "ship": 1371.15
+        "pay_orders": 47,
+        "ship_orders": 41,
+        "unshipped_orders": 6,
+        "pay": 1764.02,
+        "ship": 1622.12
       }
     },
     {
@@ -3805,6 +4207,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 0.0,
+            "ship": 24.13,
+            "margin": -32.6,
+            "profit_amt": -7.88
+          },
           {
             "date": "2026-12-18",
             "pay": 74.97,
@@ -3816,12 +4225,12 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-18",
-          "pay": 74.97,
-          "ship": 74.97,
-          "margin": 50.6,
-          "profit_amt": 37.93,
-          "profit_pct": 2.7
+          "date": "2026-12-21",
+          "pay": 0.0,
+          "ship": 24.13,
+          "margin": -32.6,
+          "profit_amt": -7.88,
+          "profit_pct": -0.1
         }
       },
       "ad_roi": null,
@@ -3832,17 +4241,17 @@
           "pay_wow": null,
           "profit_wow": null,
           "volatility": null,
-          "data_points": 1,
-          "date_range": "2026-12-18 ~ 2026-12-18"
+          "data_points": 2,
+          "date_range": "2026-12-18 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 23,
+          "rank": 32,
           "total": 32
         }
       },
-      "avg_margin": 50.6,
+      "avg_margin": 9.0,
       "ship_status": null
     },
     {
@@ -3852,6 +4261,13 @@
       ],
       "profit_daily": {
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 154.37,
+            "ship": 131.68,
+            "margin": -14.8,
+            "profit_amt": -19.55
+          },
           {
             "date": "2026-12-19",
             "pay": 192.47,
@@ -3870,33 +4286,57 @@
       },
       "latest_profit": {
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 192.47,
-          "ship": 248.58,
-          "margin": -2.2,
-          "profit_amt": -5.53,
-          "profit_pct": 8.7
+          "date": "2026-12-21",
+          "pay": 154.37,
+          "ship": 131.68,
+          "margin": -14.8,
+          "profit_amt": -19.55,
+          "profit_pct": -4.3
         }
       },
       "ad_roi": null,
-      "trend_daily": {},
-      "trend_summary": {},
+      "trend_daily": {
+        "拼多多": {
+          "daily": [
+            {
+              "date": "2026-12-18",
+              "pay": 269.21
+            },
+            {
+              "date": "2026-12-19",
+              "pay": 192.47
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 154.37
+            }
+          ],
+          "type": "stable",
+          "change_pct": 0
+        }
+      },
+      "trend_summary": {
+        "拼多多": {
+          "type": "stable",
+          "change_pct": 0
+        }
+      },
       "wow": {
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": null,
-          "data_points": 2,
-          "date_range": "2026-12-18 ~ 2026-12-19"
+          "volatility": 0.64,
+          "data_points": 3,
+          "date_range": "2026-12-18 ~ 2026-12-21"
         }
       },
       "ranking": {
         "拼多多": {
           "rank": 11,
-          "total": 20
+          "total": 21
         }
       },
-      "avg_margin": -12.3,
+      "avg_margin": -13.2,
       "ship_status": null
     },
     {
@@ -4132,6 +4572,13 @@
       "profit_daily": {
         "天猫": [
           {
+            "date": "2026-12-21",
+            "pay": 442.05,
+            "ship": 646.35,
+            "margin": 43.3,
+            "profit_amt": 279.9
+          },
+          {
             "date": "2026-12-19",
             "pay": 301.1,
             "ship": 390.95,
@@ -4154,6 +4601,13 @@
           }
         ],
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 1713.72,
+            "ship": 1642.38,
+            "margin": 10.3,
+            "profit_amt": 168.57
+          },
           {
             "date": "2026-12-19",
             "pay": 1635.59,
@@ -4179,20 +4633,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 301.1,
-          "ship": 390.95,
-          "margin": 35.8,
-          "profit_amt": 139.92,
-          "profit_pct": 5.8
+          "date": "2026-12-21",
+          "pay": 442.05,
+          "ship": 646.35,
+          "margin": 43.3,
+          "profit_amt": 279.9,
+          "profit_pct": 4.2
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 1635.59,
-          "ship": 1573.78,
-          "margin": 11.2,
-          "profit_amt": 176.64,
-          "profit_pct": -277.8
+          "date": "2026-12-21",
+          "pay": 1713.72,
+          "ship": 1642.38,
+          "margin": 10.3,
+          "profit_amt": 168.57,
+          "profit_pct": 37.2
         }
       },
       "ad_roi": {
@@ -4347,6 +4801,10 @@
             {
               "date": "2026-12-19",
               "pay": 1635.59
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 1713.72
             }
           ],
           "type": "stable",
@@ -4365,6 +4823,10 @@
             {
               "date": "2026-12-19",
               "pay": 301.1
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 442.05
             }
           ],
           "type": "stable",
@@ -4385,36 +4847,30 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.14,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.21,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.26,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.23,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 20,
+          "rank": 18,
           "total": 32
         },
         "拼多多": {
           "rank": 4,
-          "total": 20
+          "total": 21
         }
       },
-      "avg_margin": 19.1,
-      "ship_status": {
-        "pay_orders": 122,
-        "ship_orders": 107,
-        "unshipped_orders": 15,
-        "pay": 1936.69,
-        "ship": 1964.73
-      }
+      "avg_margin": 21.0,
+      "ship_status": null
     },
     {
       "name": "电梯门贴纸",
@@ -4423,6 +4879,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 1050.41,
+            "ship": 1070.88,
+            "margin": -26.3,
+            "profit_amt": -282.05
+          },
           {
             "date": "2026-12-19",
             "pay": 1742.94,
@@ -4448,12 +4911,12 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 1742.94,
-          "ship": 1186.14,
-          "margin": -4.5,
-          "profit_amt": -53.21,
-          "profit_pct": -2.2
+          "date": "2026-12-21",
+          "pay": 1050.41,
+          "ship": 1070.88,
+          "margin": -26.3,
+          "profit_amt": -282.05,
+          "profit_pct": -4.2
         }
       },
       "ad_roi": null,
@@ -4471,6 +4934,10 @@
             {
               "date": "2026-12-19",
               "pay": 1742.94
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 1050.41
             }
           ],
           "type": "stable",
@@ -4487,24 +4954,24 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 1.29,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 6.01,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 9,
+          "rank": 14,
           "total": 32
         }
       },
-      "avg_margin": 5.4,
+      "avg_margin": -2.5,
       "ship_status": {
-        "pay_orders": 30,
-        "ship_orders": 18,
-        "unshipped_orders": 12,
-        "pay": 1742.94,
-        "ship": 1186.14
+        "pay_orders": 36,
+        "ship_orders": 29,
+        "unshipped_orders": 7,
+        "pay": 1050.41,
+        "ship": 1070.88
       }
     },
     {
@@ -4515,6 +4982,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 235.78,
+            "ship": 187.1,
+            "margin": -111.1,
+            "profit_amt": -207.85
+          },
           {
             "date": "2026-12-19",
             "pay": 362.57,
@@ -4538,6 +5012,13 @@
           }
         ],
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 297.7,
+            "ship": 418.12,
+            "margin": 66.9,
+            "profit_amt": 279.84
+          },
           {
             "date": "2026-12-19",
             "pay": 164.18,
@@ -4563,20 +5044,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 362.57,
-          "ship": 764.3,
-          "margin": 43.9,
-          "profit_amt": 335.29,
-          "profit_pct": 13.8
+          "date": "2026-12-21",
+          "pay": 235.78,
+          "ship": 187.1,
+          "margin": -111.1,
+          "profit_amt": -207.85,
+          "profit_pct": -3.1
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 164.18,
-          "ship": 60.24,
-          "margin": 2.8,
-          "profit_amt": 1.66,
-          "profit_pct": -2.6
+          "date": "2026-12-21",
+          "pay": 297.7,
+          "ship": 418.12,
+          "margin": 66.9,
+          "profit_amt": 279.84,
+          "profit_pct": 61.8
         }
       },
       "ad_roi": null,
@@ -4594,6 +5075,10 @@
             {
               "date": "2026-12-19",
               "pay": 164.18
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 297.7
             }
           ],
           "type": "stable",
@@ -4612,6 +5097,10 @@
             {
               "date": "2026-12-19",
               "pay": 362.57
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 235.78
             }
           ],
           "type": "stable",
@@ -4632,36 +5121,30 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 4.13,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 1.61,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 1.21,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 1.2,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 19,
+          "rank": 20,
           "total": 32
         },
         "拼多多": {
-          "rank": 13,
-          "total": 20
+          "rank": 9,
+          "total": 21
         }
       },
-      "avg_margin": -1.4,
-      "ship_status": {
-        "pay_orders": 28,
-        "ship_orders": 22,
-        "unshipped_orders": 6,
-        "pay": 526.75,
-        "ship": 824.54
-      }
+      "avg_margin": -6.6,
+      "ship_status": null
     },
     {
       "name": "身高贴",
@@ -4670,6 +5153,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 1972.88,
+            "ship": 2132.95,
+            "margin": 24.6,
+            "profit_amt": 525.24
+          },
           {
             "date": "2026-12-19",
             "pay": 2083.6,
@@ -4695,12 +5185,12 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 2083.6,
-          "ship": 1653.25,
-          "margin": 7.2,
-          "profit_amt": 119.69,
-          "profit_pct": 4.9
+          "date": "2026-12-21",
+          "pay": 1972.88,
+          "ship": 2132.95,
+          "margin": 24.6,
+          "profit_amt": 525.24,
+          "profit_pct": 7.9
         }
       },
       "ad_roi": null,
@@ -4718,6 +5208,10 @@
             {
               "date": "2026-12-19",
               "pay": 2083.6
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 1972.88
             }
           ],
           "type": "stable",
@@ -4734,24 +5228,24 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.4,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.37,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 7,
+          "rank": 9,
           "total": 32
         }
       },
-      "avg_margin": 15.9,
+      "avg_margin": 18.1,
       "ship_status": {
-        "pay_orders": 112,
-        "ship_orders": 79,
-        "unshipped_orders": 33,
-        "pay": 2083.6,
-        "ship": 1653.25
+        "pay_orders": 116,
+        "ship_orders": 108,
+        "unshipped_orders": 8,
+        "pay": 1972.88,
+        "ship": 2132.95
       }
     },
     {
@@ -4762,6 +5256,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 6714.83,
+            "ship": 6744.71,
+            "margin": 20.4,
+            "profit_amt": 1374.81
+          },
           {
             "date": "2026-12-19",
             "pay": 6311.54,
@@ -4786,6 +5287,13 @@
         ],
         "拼多多": [
           {
+            "date": "2026-12-21",
+            "pay": 114.23,
+            "ship": 154.83,
+            "margin": 30.6,
+            "profit_amt": 47.42
+          },
+          {
             "date": "2026-12-19",
             "pay": 187.68,
             "ship": 152.68,
@@ -4803,20 +5311,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 6311.54,
-          "ship": 5202.21,
-          "margin": 0.2,
-          "profit_amt": 12.2,
-          "profit_pct": 0.5
+          "date": "2026-12-21",
+          "pay": 6714.83,
+          "ship": 6744.71,
+          "margin": 20.4,
+          "profit_amt": 1374.81,
+          "profit_pct": 20.6
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 187.68,
-          "ship": 152.68,
-          "margin": 41.8,
-          "profit_amt": 63.88,
-          "profit_pct": -100.5
+          "date": "2026-12-21",
+          "pay": 114.23,
+          "ship": 154.83,
+          "margin": 30.6,
+          "profit_amt": 47.42,
+          "profit_pct": 10.5
         }
       },
       "ad_roi": {
@@ -4928,6 +5436,24 @@
         "active_days": 9
       },
       "trend_daily": {
+        "拼多多": {
+          "daily": [
+            {
+              "date": "2026-12-18",
+              "pay": 124.63
+            },
+            {
+              "date": "2026-12-19",
+              "pay": 187.68
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 114.23
+            }
+          ],
+          "type": "stable",
+          "change_pct": 0
+        },
         "天猫": {
           "daily": [
             {
@@ -4941,6 +5467,10 @@
             {
               "date": "2026-12-19",
               "pay": 6311.54
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 6714.83
             }
           ],
           "type": "stable",
@@ -4948,6 +5478,10 @@
         }
       },
       "trend_summary": {
+        "拼多多": {
+          "type": "stable",
+          "change_pct": 0
+        },
         "天猫": {
           "type": "stable",
           "change_pct": 0
@@ -4957,16 +5491,16 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 1.47,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 1.07,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": null,
-          "data_points": 2,
-          "date_range": "2026-12-18 ~ 2026-12-19"
+          "volatility": 0.27,
+          "data_points": 3,
+          "date_range": "2026-12-18 ~ 2026-12-21"
         }
       },
       "ranking": {
@@ -4975,18 +5509,12 @@
           "total": 32
         },
         "拼多多": {
-          "rank": 12,
-          "total": 20
+          "rank": 13,
+          "total": 21
         }
       },
-      "avg_margin": 22.6,
-      "ship_status": {
-        "pay_orders": 229,
-        "ship_orders": 195,
-        "unshipped_orders": 34,
-        "pay": 6499.22,
-        "ship": 5354.89
-      }
+      "avg_margin": 23.4,
+      "ship_status": null
     },
     {
       "name": "隔热膜",
@@ -5028,7 +5556,7 @@
       },
       "ranking": {
         "天猫": {
-          "rank": 29,
+          "rank": 27,
           "total": 32
         }
       },
@@ -5150,7 +5678,7 @@
       },
       "ranking": {
         "天猫": {
-          "rank": 28,
+          "rank": 26,
           "total": 32
         }
       },
@@ -5164,6 +5692,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 71.6,
+            "ship": 71.6,
+            "margin": 49.5,
+            "profit_amt": 35.46
+          },
           {
             "date": "2026-12-19",
             "pay": 19.68,
@@ -5182,33 +5717,57 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 19.68,
-          "ship": 10.86,
-          "margin": 11.2,
-          "profit_amt": 1.21,
-          "profit_pct": 0.1
+          "date": "2026-12-21",
+          "pay": 71.6,
+          "ship": 71.6,
+          "margin": 49.5,
+          "profit_amt": 35.46,
+          "profit_pct": 0.5
         }
       },
       "ad_roi": null,
-      "trend_daily": {},
-      "trend_summary": {},
+      "trend_daily": {
+        "天猫": {
+          "daily": [
+            {
+              "date": "2026-12-18",
+              "pay": 30.26
+            },
+            {
+              "date": "2026-12-19",
+              "pay": 19.68
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 71.6
+            }
+          ],
+          "type": "stable",
+          "change_pct": 0
+        }
+      },
+      "trend_summary": {
+        "天猫": {
+          "type": "stable",
+          "change_pct": 0
+        }
+      },
       "wow": {
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": null,
-          "data_points": 2,
-          "date_range": "2026-12-18 ~ 2026-12-19"
+          "volatility": 0.51,
+          "data_points": 3,
+          "date_range": "2026-12-18 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 31,
+          "rank": 24,
           "total": 32
         }
       },
-      "avg_margin": 33.4,
+      "avg_margin": 38.8,
       "ship_status": null
     },
     {
@@ -5219,6 +5778,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 2289.03,
+            "ship": 1727.78,
+            "margin": 9.2,
+            "profit_amt": 158.56
+          },
           {
             "date": "2026-12-19",
             "pay": 2220.89,
@@ -5242,6 +5808,13 @@
           }
         ],
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 2706.62,
+            "ship": 2837.96,
+            "margin": 12.7,
+            "profit_amt": 359.86
+          },
           {
             "date": "2026-12-19",
             "pay": 2100.0,
@@ -5267,20 +5840,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 2220.89,
-          "ship": 1945.7,
-          "margin": 23.3,
-          "profit_amt": 452.56,
-          "profit_pct": 18.7
+          "date": "2026-12-21",
+          "pay": 2289.03,
+          "ship": 1727.78,
+          "margin": 9.2,
+          "profit_amt": 158.56,
+          "profit_pct": 2.4
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 2100.0,
-          "ship": 2389.07,
-          "margin": 12.9,
-          "profit_amt": 307.97,
-          "profit_pct": -484.3
+          "date": "2026-12-21",
+          "pay": 2706.62,
+          "ship": 2837.96,
+          "margin": 12.7,
+          "profit_amt": 359.86,
+          "profit_pct": 79.5
         }
       },
       "ad_roi": {
@@ -5435,6 +6008,10 @@
             {
               "date": "2026-12-19",
               "pay": 2100.0
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 2706.62
             }
           ],
           "type": "stable",
@@ -5453,6 +6030,10 @@
             {
               "date": "2026-12-19",
               "pay": 2220.89
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 2289.03
             }
           ],
           "type": "stable",
@@ -5473,35 +6054,35 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.46,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.48,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.77,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.62,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 5,
+          "rank": 7,
           "total": 32
         },
         "拼多多": {
           "rank": 3,
-          "total": 20
+          "total": 21
         }
       },
       "avg_margin": 11.2,
       "ship_status": {
-        "pay_orders": 194,
-        "ship_orders": 174,
-        "unshipped_orders": 20,
-        "pay": 4320.89,
-        "ship": 4334.77
+        "pay_orders": 223,
+        "ship_orders": 195,
+        "unshipped_orders": 28,
+        "pay": 4995.65,
+        "ship": 4565.74
       }
     },
     {
@@ -5512,6 +6093,13 @@
       ],
       "profit_daily": {
         "天猫": [
+          {
+            "date": "2026-12-21",
+            "pay": 101.01,
+            "ship": 129.14,
+            "margin": 52.0,
+            "profit_amt": 67.14
+          },
           {
             "date": "2026-12-19",
             "pay": 18.1,
@@ -5535,6 +6123,13 @@
           }
         ],
         "拼多多": [
+          {
+            "date": "2026-12-21",
+            "pay": 8928.49,
+            "ship": 9185.88,
+            "margin": -6.8,
+            "profit_amt": -624.27
+          },
           {
             "date": "2026-12-19",
             "pay": 10236.56,
@@ -5560,20 +6155,20 @@
       },
       "latest_profit": {
         "天猫": {
-          "date": "2026-12-19",
-          "pay": 18.1,
-          "ship": 14.54,
-          "margin": -26.6,
-          "profit_amt": -3.87,
-          "profit_pct": -0.2
+          "date": "2026-12-21",
+          "pay": 101.01,
+          "ship": 129.14,
+          "margin": 52.0,
+          "profit_amt": 67.14,
+          "profit_pct": 1.0
         },
         "拼多多": {
-          "date": "2026-12-19",
-          "pay": 10236.56,
-          "ship": 10505.33,
-          "margin": -5.9,
-          "profit_amt": -621.41,
-          "profit_pct": 977.2
+          "date": "2026-12-21",
+          "pay": 8928.49,
+          "ship": 9185.88,
+          "margin": -6.8,
+          "profit_amt": -624.27,
+          "profit_pct": -137.9
         }
       },
       "ad_roi": {
@@ -5728,6 +6323,10 @@
             {
               "date": "2026-12-19",
               "pay": 10236.56
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 8928.49
             }
           ],
           "type": "stable",
@@ -5746,6 +6345,10 @@
             {
               "date": "2026-12-19",
               "pay": 18.1
+            },
+            {
+              "date": "2026-12-21",
+              "pay": 101.01
             }
           ],
           "type": "stable",
@@ -5766,35 +6369,35 @@
         "天猫": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 2.77,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 3.64,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         },
         "拼多多": {
           "pay_wow": null,
           "profit_wow": null,
-          "volatility": 0.13,
-          "data_points": 3,
-          "date_range": "2026-12-17 ~ 2026-12-19"
+          "volatility": 0.14,
+          "data_points": 4,
+          "date_range": "2026-12-17 ~ 2026-12-21"
         }
       },
       "ranking": {
         "天猫": {
-          "rank": 32,
+          "rank": 23,
           "total": 32
         },
         "拼多多": {
           "rank": 1,
-          "total": 20
+          "total": 21
         }
       },
-      "avg_margin": -6.0,
+      "avg_margin": 1.2,
       "ship_status": {
-        "pay_orders": 1048,
-        "ship_orders": 962,
-        "unshipped_orders": 86,
-        "pay": 10254.66,
-        "ship": 10519.87
+        "pay_orders": 837,
+        "ship_orders": 789,
+        "unshipped_orders": 48,
+        "pay": 9029.5,
+        "ship": 9315.02
       }
     }
   ],

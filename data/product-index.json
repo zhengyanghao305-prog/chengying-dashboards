@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:28:06",
+  "updated": "2026-12-26T09:14:05",
   "total": 39,
   "products": [
     {
@@ -604,16 +604,6 @@
       "ad_roi": {
         "daily_series": [
           {
-            "date": "2026-12-11",
-            "cost": 64.85,
-            "gmv": 199.1,
-            "roi": 3.07,
-            "orders": 0,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
-          {
             "date": "2026-12-12",
             "cost": 15.56,
             "gmv": 44.98,
@@ -692,19 +682,29 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 27.55,
+            "gmv": 181.45,
+            "roi": 6.59,
+            "orders": 3,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 380.56,
-        "total_gmv": 1980.25,
-        "blended_roi": 5.2,
-        "total_orders": 1,
+        "total_cost": 343.26,
+        "total_gmv": 1962.6,
+        "blended_roi": 5.72,
+        "total_orders": 4,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 380.56,
-            "gmv": 1980.25,
-            "roi": 5.2,
-            "orders": 1
+            "cost": 343.26,
+            "gmv": 1962.6,
+            "roi": 5.72,
+            "orders": 4
           }
         ],
         "active_days": 9
@@ -1159,16 +1159,6 @@
       "ad_roi": {
         "daily_series": [
           {
-            "date": "2026-12-11",
-            "cost": 206.46,
-            "gmv": 739.84,
-            "roi": 3.58,
-            "orders": 1,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
-          {
             "date": "2026-12-12",
             "cost": 183.04,
             "gmv": 633.77,
@@ -1267,19 +1257,29 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 196.23,
+            "gmv": 616.5,
+            "roi": 3.14,
+            "orders": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 1988.93,
-        "total_gmv": 7009.83,
-        "blended_roi": 3.52,
-        "total_orders": 23,
+        "total_cost": 1978.7,
+        "total_gmv": 6886.49,
+        "blended_roi": 3.48,
+        "total_orders": 22,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 1988.93,
-            "gmv": 7009.83,
-            "roi": 3.52,
-            "orders": 23
+            "cost": 1978.7,
+            "gmv": 6886.49,
+            "roi": 3.48,
+            "orders": 22
           }
         ],
         "active_days": 11
@@ -1411,22 +1411,32 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 13.74,
+            "gmv": 28.78,
+            "roi": 2.09,
+            "orders": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 6.87,
-        "total_gmv": 12.31,
-        "blended_roi": 1.79,
+        "total_cost": 20.61,
+        "total_gmv": 41.09,
+        "blended_roi": 1.99,
         "total_orders": 0,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 6.87,
-            "gmv": 12.31,
-            "roi": 1.79,
+            "cost": 20.61,
+            "gmv": 41.09,
+            "roi": 1.99,
             "orders": 0
           }
         ],
-        "active_days": 1
+        "active_days": 2
       },
       "trend_daily": {},
       "trend_summary": {},
@@ -1566,16 +1576,6 @@
       "ad_roi": {
         "daily_series": [
           {
-            "date": "2026-12-11",
-            "cost": 22.16,
-            "gmv": 46.16,
-            "roi": 2.08,
-            "orders": 2,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
-          {
             "date": "2026-12-12",
             "cost": 26.23,
             "gmv": 28.56,
@@ -1674,19 +1674,29 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 34.17,
+            "gmv": 57.55,
+            "roi": 1.68,
+            "orders": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 253.22,
-        "total_gmv": 544.75,
-        "blended_roi": 2.15,
-        "total_orders": 6,
+        "total_cost": 265.23,
+        "total_gmv": 556.14,
+        "blended_roi": 2.1,
+        "total_orders": 4,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 253.22,
-            "gmv": 544.75,
-            "roi": 2.15,
-            "orders": 6
+            "cost": 265.23,
+            "gmv": 556.14,
+            "roi": 2.1,
+            "orders": 4
           }
         ],
         "active_days": 11
@@ -1937,16 +1947,6 @@
       "ad_roi": {
         "daily_series": [
           {
-            "date": "2026-12-11",
-            "cost": 103.9,
-            "gmv": 347.5,
-            "roi": 3.34,
-            "orders": 3,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
-          {
             "date": "2026-12-12",
             "cost": 20.43,
             "gmv": 69.31,
@@ -2045,19 +2045,29 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 74.25,
+            "gmv": 311.6,
+            "roi": 4.2,
+            "orders": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 867.4,
-        "total_gmv": 3002.87,
-        "blended_roi": 3.46,
-        "total_orders": 15,
+        "total_cost": 837.75,
+        "total_gmv": 2966.97,
+        "blended_roi": 3.54,
+        "total_orders": 12,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 867.4,
-            "gmv": 3002.87,
-            "roi": 3.46,
-            "orders": 15
+            "cost": 837.75,
+            "gmv": 2966.97,
+            "roi": 3.54,
+            "orders": 12
           }
         ],
         "active_days": 11
@@ -2406,22 +2416,32 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 12.57,
+            "gmv": 35.9,
+            "roi": 2.86,
+            "orders": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 777.21,
-        "total_gmv": 2259.84,
+        "total_cost": 789.78,
+        "total_gmv": 2295.74,
         "blended_roi": 2.91,
         "total_orders": 0,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 777.21,
-            "gmv": 2259.84,
+            "cost": 789.78,
+            "gmv": 2295.74,
             "roi": 2.91,
             "orders": 0
           }
         ],
-        "active_days": 10
+        "active_days": 11
       },
       "trend_daily": {
         "拼多多": {
@@ -2684,22 +2704,32 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 76.57,
+            "gmv": 191.1,
+            "roi": 2.5,
+            "orders": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 79.86,
-        "total_gmv": 203.65,
-        "blended_roi": 2.55,
+        "total_cost": 156.43,
+        "total_gmv": 394.75,
+        "blended_roi": 2.52,
         "total_orders": 2,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 79.86,
-            "gmv": 203.65,
-            "roi": 2.55,
+            "cost": 156.43,
+            "gmv": 394.75,
+            "roi": 2.52,
             "orders": 2
           }
         ],
-        "active_days": 3
+        "active_days": 4
       },
       "trend_daily": {
         "拼多多": {
@@ -3137,16 +3167,6 @@
       "ad_roi": {
         "daily_series": [
           {
-            "date": "2026-12-11",
-            "cost": 270.08,
-            "gmv": 752.69,
-            "roi": 2.79,
-            "orders": 5,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
-          {
             "date": "2026-12-12",
             "cost": 299.2,
             "gmv": 826.34,
@@ -3245,19 +3265,29 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 202.14,
+            "gmv": 567.94,
+            "roi": 2.81,
+            "orders": 6,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 3059.71,
-        "total_gmv": 8465.23,
+        "total_cost": 2991.77,
+        "total_gmv": 8280.48,
         "blended_roi": 2.77,
-        "total_orders": 71,
+        "total_orders": 72,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 3059.71,
-            "gmv": 8465.23,
+            "cost": 2991.77,
+            "gmv": 8280.48,
             "roi": 2.77,
-            "orders": 71
+            "orders": 72
           }
         ],
         "active_days": 11
@@ -3502,16 +3532,6 @@
       "ad_roi": {
         "daily_series": [
           {
-            "date": "2026-12-11",
-            "cost": 15.84,
-            "gmv": 61.68,
-            "roi": 3.89,
-            "orders": 0,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
-          {
             "date": "2026-12-12",
             "cost": 22.42,
             "gmv": 112.48,
@@ -3610,19 +3630,29 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 72.81,
+            "gmv": 265.93,
+            "roi": 3.65,
+            "orders": 1,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 618.68,
-        "total_gmv": 2361.58,
-        "blended_roi": 3.82,
-        "total_orders": 7,
+        "total_cost": 675.65,
+        "total_gmv": 2565.83,
+        "blended_roi": 3.8,
+        "total_orders": 8,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 618.68,
-            "gmv": 2361.58,
-            "roi": 3.82,
-            "orders": 7
+            "cost": 675.65,
+            "gmv": 2565.83,
+            "roi": 3.8,
+            "orders": 8
           }
         ],
         "active_days": 11
@@ -4349,16 +4379,6 @@
       "ad_roi": {
         "daily_series": [
           {
-            "date": "2026-12-11",
-            "cost": 72.21,
-            "gmv": 47.52,
-            "roi": 0.66,
-            "orders": 47,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
-          {
             "date": "2026-12-13",
             "cost": 7.77,
             "gmv": 15.46,
@@ -4449,20 +4469,20 @@
             "ctr": 0
           }
         ],
-        "total_cost": 237.13,
-        "total_gmv": 356.63,
-        "blended_roi": 1.5,
-        "total_orders": 48,
+        "total_cost": 164.92,
+        "total_gmv": 309.11,
+        "blended_roi": 1.87,
+        "total_orders": 1,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 237.13,
-            "gmv": 356.63,
-            "roi": 1.5,
-            "orders": 48
+            "cost": 164.92,
+            "gmv": 309.11,
+            "roi": 1.87,
+            "orders": 1
           }
         ],
-        "active_days": 10
+        "active_days": 9
       },
       "trend_daily": {},
       "trend_summary": {},
@@ -4602,16 +4622,6 @@
       "ad_roi": {
         "daily_series": [
           {
-            "date": "2026-12-11",
-            "cost": 1154.78,
-            "gmv": 3743.69,
-            "roi": 3.24,
-            "orders": 28,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
-          {
             "date": "2026-12-12",
             "cost": 1434.26,
             "gmv": 4424.47,
@@ -4710,19 +4720,29 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 826.27,
+            "gmv": 2717.8,
+            "roi": 3.29,
+            "orders": 21,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 10642.73,
-        "total_gmv": 35783.39,
-        "blended_roi": 3.36,
-        "total_orders": 265,
+        "total_cost": 10314.22,
+        "total_gmv": 34757.5,
+        "blended_roi": 3.37,
+        "total_orders": 258,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 10642.73,
-            "gmv": 35783.39,
-            "roi": 3.36,
-            "orders": 265
+            "cost": 10314.22,
+            "gmv": 34757.5,
+            "roi": 3.37,
+            "orders": 258
           }
         ],
         "active_days": 11
@@ -5598,16 +5618,6 @@
       "ad_roi": {
         "daily_series": [
           {
-            "date": "2026-12-11",
-            "cost": 58.35,
-            "gmv": 141.07,
-            "roi": 2.42,
-            "orders": 0,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
-          {
             "date": "2026-12-12",
             "cost": 92.28,
             "gmv": 223.08,
@@ -5696,18 +5706,28 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 182.62,
+            "gmv": 619.84,
+            "roi": 3.39,
+            "orders": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 1247.81,
-        "total_gmv": 3669.61,
-        "blended_roi": 2.94,
+        "total_cost": 1372.08,
+        "total_gmv": 4148.38,
+        "blended_roi": 3.02,
         "total_orders": 10,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 1247.81,
-            "gmv": 3669.61,
-            "roi": 2.94,
+            "cost": 1372.08,
+            "gmv": 4148.38,
+            "roi": 3.02,
             "orders": 10
           }
         ],
@@ -5730,16 +5750,6 @@
       "ad_roi": {
         "daily_series": [
           {
-            "date": "2026-12-11",
-            "cost": 6.95,
-            "gmv": 14.6,
-            "roi": 2.1,
-            "orders": 0,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
-          {
             "date": "2026-12-19",
             "cost": 6.79,
             "gmv": 14.68,
@@ -5760,20 +5770,20 @@
             "ctr": 0
           }
         ],
-        "total_cost": 19.21,
-        "total_gmv": 42.46,
-        "blended_roi": 2.21,
+        "total_cost": 12.26,
+        "total_gmv": 27.86,
+        "blended_roi": 2.27,
         "total_orders": 0,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 19.21,
-            "gmv": 42.46,
-            "roi": 2.21,
+            "cost": 12.26,
+            "gmv": 27.86,
+            "roi": 2.27,
             "orders": 0
           }
         ],
-        "active_days": 3
+        "active_days": 2
       },
       "trend_daily": {},
       "trend_summary": {},
@@ -5913,16 +5923,6 @@
       "ad_roi": {
         "daily_series": [
           {
-            "date": "2026-12-11",
-            "cost": 402.22,
-            "gmv": 1036.79,
-            "roi": 2.58,
-            "orders": 2,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
-          {
             "date": "2026-12-12",
             "cost": 514.74,
             "gmv": 1329.19,
@@ -6021,19 +6021,29 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 797.26,
+            "gmv": 2031.49,
+            "roi": 2.55,
+            "orders": 1,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 5945.38,
-        "total_gmv": 15269.26,
+        "total_cost": 6340.42,
+        "total_gmv": 16263.96,
         "blended_roi": 2.57,
-        "total_orders": 24,
+        "total_orders": 23,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 5945.38,
-            "gmv": 15269.26,
+            "cost": 6340.42,
+            "gmv": 16263.96,
             "roi": 2.57,
-            "orders": 24
+            "orders": 23
           }
         ],
         "active_days": 11
@@ -6894,22 +6904,32 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 17.05,
+            "gmv": 63.06,
+            "roi": 3.7,
+            "orders": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 162.3,
-        "total_gmv": 565.8,
-        "blended_roi": 3.49,
+        "total_cost": 179.35,
+        "total_gmv": 628.86,
+        "blended_roi": 3.51,
         "total_orders": 0,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 162.3,
-            "gmv": 565.8,
-            "roi": 3.49,
+            "cost": 179.35,
+            "gmv": 628.86,
+            "roi": 3.51,
             "orders": 0
           }
         ],
-        "active_days": 8
+        "active_days": 9
       },
       "trend_daily": {
         "拼多多": {
@@ -7100,16 +7120,6 @@
       "ad_roi": {
         "daily_series": [
           {
-            "date": "2026-12-11",
-            "cost": 11.21,
-            "gmv": 23.11,
-            "roi": 2.06,
-            "orders": 0,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
-          {
             "date": "2026-12-14",
             "cost": 5.77,
             "gmv": 11.69,
@@ -7140,20 +7150,20 @@
             "ctr": 0
           }
         ],
-        "total_cost": 28.52,
-        "total_gmv": 55.6,
-        "blended_roi": 1.95,
+        "total_cost": 17.31,
+        "total_gmv": 32.49,
+        "blended_roi": 1.88,
         "total_orders": 0,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 28.52,
-            "gmv": 55.6,
-            "roi": 1.95,
+            "cost": 17.31,
+            "gmv": 32.49,
+            "roi": 1.88,
             "orders": 0
           }
         ],
-        "active_days": 4
+        "active_days": 3
       },
       "trend_daily": {},
       "trend_summary": {},
@@ -7413,16 +7423,6 @@
       "ad_roi": {
         "daily_series": [
           {
-            "date": "2026-12-11",
-            "cost": 588.79,
-            "gmv": 2589.43,
-            "roi": 4.4,
-            "orders": 14,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
-          {
             "date": "2026-12-12",
             "cost": 614.76,
             "gmv": 2817.93,
@@ -7521,19 +7521,29 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 620.92,
+            "gmv": 2730.36,
+            "roi": 4.4,
+            "orders": 16,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 6271.83,
-        "total_gmv": 27410.26,
+        "total_cost": 6303.96,
+        "total_gmv": 27551.19,
         "blended_roi": 4.37,
-        "total_orders": 128,
+        "total_orders": 130,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 6271.83,
-            "gmv": 27410.26,
+            "cost": 6303.96,
+            "gmv": 27551.19,
             "roi": 4.37,
-            "orders": 128
+            "orders": 130
           }
         ],
         "active_days": 11
@@ -7784,16 +7794,6 @@
       "ad_roi": {
         "daily_series": [
           {
-            "date": "2026-12-11",
-            "cost": 2475.21,
-            "gmv": 10362.92,
-            "roi": 4.19,
-            "orders": 1691,
-            "impressions": 0,
-            "clicks": 0,
-            "ctr": 0
-          },
-          {
             "date": "2026-12-12",
             "cost": 2995.88,
             "gmv": 12556.86,
@@ -7892,19 +7892,29 @@
             "impressions": 0,
             "clicks": 0,
             "ctr": 0
+          },
+          {
+            "date": "2026-12-25",
+            "cost": 2564.61,
+            "gmv": 10297.7,
+            "roi": 4.02,
+            "orders": 83,
+            "impressions": 0,
+            "clicks": 0,
+            "ctr": 0
           }
         ],
-        "total_cost": 28671.35,
-        "total_gmv": 117026.13,
-        "blended_roi": 4.08,
-        "total_orders": 8200,
+        "total_cost": 28760.75,
+        "total_gmv": 116960.91,
+        "blended_roi": 4.07,
+        "total_orders": 6592,
         "channels": [
           {
             "channel": "商品推广",
-            "cost": 28671.35,
-            "gmv": 117026.13,
-            "roi": 4.08,
-            "orders": 8200
+            "cost": 28760.75,
+            "gmv": 116960.91,
+            "roi": 4.07,
+            "orders": 6592
           }
         ],
         "active_days": 11

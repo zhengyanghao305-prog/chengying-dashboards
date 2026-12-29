@@ -6,7 +6,7 @@
   "done": 5,
   "skipped": 2,
   "current": "核心板块全量同步",
-  "heartbeat": 1798508144,
+  "heartbeat": 1798508181,
   "steps": [
     {
       "label": "产品索引 product-index",
@@ -51,10 +51,10 @@
     {
       "label": "核心板块全量同步",
       "status": "running",
-      "msg": "运行中（146s）…",
+      "msg": "运行中（183s）…",
       "ts": "09:33:17",
-      "elapsed_sec": 146,
-      "log_tail": "[3.5/4] 注入我方产品链接数据 ...\n  我方产品匹配: 共19条\n✔ 已输出 F:\\workbuddy\\工作台\\data\\competition.json\n  市占趋势品类: 10 个: ['白板', '黑板', '肤感', '异形猫抓贴', '哑面', '点断撕', '开关贴', '铝箔隔热棉', '家具膜', '点断撕不算黑标']\n  竞品监控sheet: ['白板 幕布', '静电黑板贴', '肤感', '哑面', '点断撕', '带胶地毯防猫抓', '弱粘', '家具膜', '开关贴', '卡通猫抓板', '保护膜', '铝箔隔热棉', '保护膜特殊尺寸', '油烟贴', '猫抓板', '带胶地毯', '瓷砖贴', '静电、带胶磨砂膜', 'PVC布纹', '木纹油烟贴', '身高贴', '减肥计划表', '隔热膜']\n  仅竞品监控品类: ['带胶地毯防猫抓', '弱粘', '保护膜', '保护膜特殊尺寸', '油烟贴', '猫抓板', '带胶地毯', '瓷砖贴', '静电带胶磨砂膜', 'PVC布纹', '木纹油烟贴', '身高贴', '减肥计划表', '隔热膜']\n  汇总条目: 15, 市场概况条目: 11\n  天猫品类: 12 个, 天猫仅竞品品类: 0 个\n📝 已写入 data/last-update.json（2026-12-29 09:35:43）\n\n⏳ 数据完整性自检：6 条待同步 → 待同步: 2026-12-28 拼多多; 2026-12-28 天猫; 2026-12-28 双平台; 2026-12-28 拼多多; 2026-12-28 天猫; 2026-12-28 双平台\n  [WARN] 推送 _fb_inv 失败: HTTP Error 404: Not Found"
+      "elapsed_sec": 183,
+      "log_tail": "  [WARN] 推送 owner_notify_state 失败: HTTP Error 404: Not Found\n  [WARN] 推送 platform-trend 失败: HTTP Error 404: Not Found\n  [WARN] 推送 product-index 失败: HTTP Error 404: Not Found\n  [WARN] 推送 product-links 失败: Remote end closed connection without response\n  [WARN] 推送 sales-alert 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-details 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-profit-history 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-ship-detail 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sync 失败: HTTP Error 404: Not Found\n  [WARN] 推送 trend-analysis 失败: HTTP Error 404: Not Found\n☁️ 已推送 0/47 个板块到云端(Railway)，所有网页版已同步\n→ 部署到 GitHub Pages（新工作台）..."
     }
   ]
 }

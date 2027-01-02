@@ -6,7 +6,7 @@
   "done": 5,
   "skipped": 2,
   "current": "核心板块全量同步",
-  "heartbeat": 1798854308,
+  "heartbeat": 1798854365,
   "steps": [
     {
       "label": "产品索引 product-index",
@@ -51,10 +51,10 @@
     {
       "label": "核心板块全量同步",
       "status": "running",
-      "msg": "运行中（318s）…",
+      "msg": "运行中（375s）…",
       "ts": "09:39:49",
-      "elapsed_sec": 318,
-      "log_tail": "✅ 主数据已写入 F:/workbuddy/工作台\\data\\sales-alert.json (204 条)\n📝 运行日志：success（写入 204 条主数据）\n\n==================================================\n同步板块: ad-roi (推广投放 ROI)\n==================================================\n  拉取天猫推广明细数据 ...\n    → 拉到 200 条天猫推广计划明细\n  拉取天猫短视频推广数据 ...\n    → 拉到 200 条天猫短视频推广明细\n  拉取拼多多推广明细 ...\n    → 拉到 200 条拼多多推广明细"
+      "elapsed_sec": 375,
+      "log_tail": "  [WARN] 推送 owner_notify_state 失败: HTTP Error 404: Not Found\n  [WARN] 推送 platform-trend 失败: HTTP Error 404: Not Found\n  [WARN] 推送 product-index 失败: HTTP Error 404: Not Found\n  [WARN] 推送 product-links 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-details 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-profit-history 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sales-alert-ship-detail 失败: HTTP Error 404: Not Found\n  [WARN] 推送 sync 失败: HTTP Error 404: Not Found\n  [WARN] 推送 trend-analysis 失败: HTTP Error 404: Not Found\n☁️ 已推送 0/47 个板块到云端(Railway)，所有网页版已同步\n→ 部署到 GitHub Pages（新工作台）..."
     }
   ]
 }
